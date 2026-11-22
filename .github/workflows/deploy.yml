@@ -1,10 +1,9 @@
 name: Deploy to GitHub Pages
 
-# The site is rendered by the MicroWebStacks md-render engine
-# (https://github.com/MicroWebStacks/astro-huge-doc), not by an Astro project
-# checked into this repository. This repository owns content/, public/,
-# manifest.yaml and this workflow; the renderer is pinned below and installed
-# by the Action.
+# The site uses a pinned astro-huge-doc source engine. The responsive-image
+# implementation is not in the published npm engines through 0.0.26. Return to
+# the composite Action only after testing a release that contains the change;
+# updating an Action SHA alone does not update its installed engine package.
 
 on:
   # Trigger the workflow every time you push to the `main` branch
@@ -30,23 +29,49 @@ jobs:
     steps:
       - name: Checkout your repository using git
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Checkout pinned renderer
+        uses: actions/checkout@v4
+        with:
+          repository: MicroWebStacks/astro-huge-doc
+          ref: 4005092c48eec8c8ad6ef8efc5ba2ff70a1ec988
+          path: .tmp/md-render-engine
+          persist-credentials: false
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: '10.20.0'
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+          cache: pnpm
+          cache-dependency-path: .tmp/md-render-engine/pnpm-lock.yaml
+
+      - name: Check plan indexes
+        run: npm run check:plans
+
+      - name: Install renderer dependencies
+        # Keep optional/native dependencies: full collection needs Sharp.
+        run: pnpm --dir .tmp/md-render-engine install --frozen-lockfile
 
       - name: Render static site
         id: render
-        # Pinned to a SHA: astro-huge-doc has no release tags yet.
-        uses: MicroWebStacks/astro-huge-doc@fc0d7d2314abcb46830708dde46de9b0d90049db
-        with:
-          # Exact @microwebstacks/md-render version. There is no default on
-          # purpose: versions before 0.0.24 lack the `build` command the
-          # Action calls.
-          engine-version: '0.0.24'
-          # Node 20 is deprecated on runners; the engine requires 22+ and the
-          # Action rejects anything lower before it installs.
-          node-version: '24'
-          workspace: '.'
-          out-dir: 'dist'
-          # User/org Pages site, served from the domain root, so no `base`.
-          site: 'https://homesmartmesh.github.io/'
+        env:
+          ASTRO_TELEMETRY_DISABLED: '1'
+        run: |
+          set -euo pipefail
+          echo "Renderer $(git -C .tmp/md-render-engine rev-parse HEAD), Node $(node --version)"
+          node .tmp/md-render-engine/bin/md-render.js build \
+            --workspace . --out-dir dist --site 'https://homesmartmesh.github.io/'
+          echo "artifact-path=${GITHUB_WORKSPACE}/dist" >> "$GITHUB_OUTPUT"
+
+      - name: Verify responsive image artifact
+        run: node scripts/check-image-previews.js dist
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

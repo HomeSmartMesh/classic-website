@@ -1,6 +1,7 @@
 .astro
 dist
 .structure/
+.tmp/
 public/menu.json
 pnpm-lock.yaml
 
