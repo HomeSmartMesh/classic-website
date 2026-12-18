@@ -12,6 +12,7 @@ toc: false
 # 3D Printing
 
 ```yaml cards
+- uid: 3dprinting.nfc-whale
 - uid: 3dprinting.kayak_trailer
 - uid: 3dprinting.light_switch_cover
 - uid: 3dprinting.switch_socket_cover

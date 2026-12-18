@@ -9,6 +9,8 @@ order: 1
 ---
 
 ```yaml cards
+- uid: projects.nfc-whale
+  width_rem: 20
 - uid: robotics.rovi
   width_rem: 20
 - uid: 3dprinting

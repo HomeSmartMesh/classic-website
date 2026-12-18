@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-labelledby="title description">
+  <title id="title">How the NFC Whale plays a song</title>
+  <desc id="description">A figurine with an NTAG215 tag gives its ID to the whale over NFC. The whale sends the ID to the phone over Bluetooth. The phone plays the matching song.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" viewBox="0 0 6 6">
+      <path d="M1 1L5 3L1 5" fill="none" stroke="#5d7486" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="838" height="248" rx="18" fill="#f1f5f9" stroke="#d3dde6"/>
+  <g stroke-width="1">
+    <rect x="24" y="28" width="196" height="194" rx="13" fill="#ffffff" stroke="#d3dde6"/>
+    <rect x="312" y="28" width="206" height="194" rx="13" fill="#dcebfa" stroke="#a9c9e8"/>
+    <rect x="620" y="28" width="196" height="194" rx="13" fill="#ffffff" stroke="#d3dde6"/>
+  </g>
+  <g stroke="#5d7486" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M228 125H303"/>
+    <path d="M526 125H611"/>
+  </g>
+  <!-- owl -->
+  <path d="M100 56l10 7h24l10-7v34a22 22 0 0 1-44 0z" fill="#1f7fd1"/>
+  <circle cx="113" cy="76" r="7" fill="#ffffff"/><circle cx="131" cy="76" r="7" fill="#ffffff"/>
+  <circle cx="113" cy="76" r="3" fill="#16324a"/><circle cx="131" cy="76" r="3" fill="#16324a"/>
+  <path d="M119 84h6l-3 6z" fill="#f0b040"/>
+  <rect x="96" y="112" width="52" height="7" rx="3.5" fill="#16324a"/>
+  <!-- whale -->
+  <path d="M358 102c0-26 20-40 48-40 26 0 38 14 54 10 6-2 8-6 8-12-8 0-15-6-15-15 9-1 16 3 19 10 4-7 11-10 19-8 0 10-7 16-15 16 2 20-10 39-30 39z" fill="#1f7fd1"/>
+  <path d="M358 102h88c10 0 18-2 22-6-4 14-14 22-32 22h-56c-14 0-22-6-22-16z" fill="#ffffff" stroke="#a9c9e8"/>
+  <circle cx="378" cy="90" r="3.5" fill="#16324a"/>
+  <!-- phone -->
+  <rect x="694" y="48" width="48" height="74" rx="8" fill="#16324a"/>
+  <rect x="699" y="55" width="38" height="60" rx="3" fill="#dcebfa"/>
+  <path d="M713 98V74l14-4v24" fill="none" stroke="#1f7fd1" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="709" cy="98" r="4.5" fill="#1f7fd1"/><circle cx="723" cy="94" r="4.5" fill="#1f7fd1"/>
+  <g font-family="system-ui, 'Segoe UI', sans-serif" text-anchor="middle" fill="#16324a">
+    <g font-size="20" font-weight="650">
+      <text x="122" y="152">Figurine</text>
+      <text x="415" y="152">Whale</text>
+      <text x="718" y="152">Phone</text>
+    </g>
+    <g font-size="15" fill="#415a6e">
+      <text x="122" y="178">NTAG215 sticker</text><text x="122" y="200">holds only an ID</text>
+      <text x="415" y="178">PN532 reads the tag</text><text x="415" y="200">ESP32-C3 sends the ID</text>
+      <text x="718" y="178">Android app finds</text><text x="718" y="200">and plays the song</text>
+    </g>
+    <g font-size="15" font-weight="600" fill="#415a6e">
+      <text x="266" y="112">NFC</text>
+      <text x="569" y="112">Bluetooth</text>
+    </g>
+  </g>
+</svg>

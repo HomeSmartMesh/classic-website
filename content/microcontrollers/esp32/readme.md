@@ -10,6 +10,7 @@ features:
 ---
 
 ```yaml cards
+- uid: microcontrollers.esp32.nfc-reader
 - uid: microcontrollers.esp32.c3-oled42
 - uid: microcontrollers.esp32.waveshare-s3-3.5
 - uid: microcontrollers.esp32.esp32-c3-devkitm-1
