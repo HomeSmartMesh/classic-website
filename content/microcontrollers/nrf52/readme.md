@@ -10,4 +10,5 @@ order: 4
 - uid: microcontrollers.nrf52.usb_dongle
 - uid: microcontrollers.nrf52.uart_dongle
 - uid: microcontrollers.nrf52.trick_tracker
+- uid: microcontrollers.nrf52.zephyr
 ```

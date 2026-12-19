@@ -27,6 +27,14 @@ node scripts/check-image-previews.js dist
 GitHub Pages and rebuilds after each change in `content/` or `public/`. It reports broken
 internal links and warns when the engine checkout differs from the deployed commit.
 
+## Archive and moved pages
+
+- `content/archive/` is on the website. It holds retired work that is worth showing, and each page starts with a notice.
+- `archive/` is not on the website. It keeps old versions and pages not worth showing, see [its README](archive/README.md). Put the old version there before a big rewrite.
+- When a page moves, add its old address to `forwards.json`. The preview and the deployment write a forwarding page for it.
+
+## Photos
+
 Before adding photos run `npm run photos:strip`. It removes location and camera data without
 changing the picture. The deployment stops when a photo still has such data.
 

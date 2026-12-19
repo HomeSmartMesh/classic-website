@@ -30,4 +30,4 @@ order: 3
 :image[]{alt="Applications" src="/images/stm32_bluepill.webp" width="400"}
 
 * [Expansion boards Hackaday project](https://hackaday.io/project/21396-stm32-blue-pill-iot-expansion-boards)
-* [MQTT 8 Channels dimmer](https://hackaday.io/project/28678-stm32-bluepill-x8-edison-bulbs-with-nrf-and-mqtt)
+* [Retro Light](/projects/retro-light/), a dimmer with eight channels

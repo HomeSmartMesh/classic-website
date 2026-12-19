@@ -31,7 +31,7 @@ For a detailed list of used devices and their documentation see the [devices lis
 
 :button[]{link="https://developers.meethue.com/develop/get-started-2/" label="meethue developers" }
 
-* [Hue Light Control](/frameworks/raspi/#hue-light-control) from Aquara wall switches and buttons
+* [Hue Light Control](/archive/raspi-iot/#hue-light-control) from Aquara wall switches and buttons
 * The [Smart Home3D webapp](/web/home3d/) is using the hue API, and advanced light groups dimming with 3d sliders
 
 ### Zigbee2mqtt
@@ -146,16 +146,14 @@ reference documents to be accessed through TI website
 
 ### TI MCUs
 
-| Chip | Feature |
-| ---- | ------- |
-| [CC2531](https://www.ti.com/product/CC2531) | USB, 8051, IEEE 802.15.4 & Zigbee |
-| [CC2530](https://www.ti.com/product/CC2530) | No USB, 8051 |
-| CC2591 | range extender |
-| CC2592 | range extender |
-| CC2533 | remote control |
-| [CC2538 datasheet](https://www.ti.com/lit/ds/swrs096d/swrs096d.pdf) | USB, ARM M3, + 6LoWPAN |
-| [CC2630 datasheet](https://www.ti.com/lit/ds/symlink/cc2630.pdf) | ARM-M3, ARM-M0, No USB |
-| CC2652R | ARM-M4F, ARM-M0, No USB |
+* [CC2531](https://www.ti.com/product/CC2531): USB, 8051, IEEE 802.15.4 & Zigbee
+* [CC2530](https://www.ti.com/product/CC2530): No USB, 8051
+* CC2591: range extender
+* CC2592: range extender
+* CC2533: remote control
+* [CC2538 datasheet](https://www.ti.com/lit/ds/swrs096d/swrs096d.pdf): USB, ARM M3, + 6LoWPAN
+* [CC2630 datasheet](https://www.ti.com/lit/ds/symlink/cc2630.pdf): ARM-M3, ARM-M0, No USB
+* CC2652R: ARM-M4F, ARM-M0, No USB
 
 * instructive reference : [TI wireless connectivity](https://www.ti.com/lit/wp/swry010a/swry010a.pdf)
 
@@ -202,7 +200,7 @@ Unfortunately not supported by Zigbee2mqtt, but there's chance in case they move
 
 * cheap, around 9€ [on Mouser](https://www.mouser.de/ProductDetail/Nordic-Semiconductor/nRF52840-Dongle?qs=gTYE2QTfZfTbdrOaMHWEZg==)
 
-* See also its usage in the [custom mesh framework](/protocols/simple_mesh/#usb-dongle-nrf52840).
+* See also its usage in the [custom mesh framework](/archive/simple-mesh/#usb-dongle-nrf52840).
 
 ### Eurotronics Heating
 
@@ -233,7 +231,7 @@ Provided measures
 
 Used in applications
 
-* [Home heating app](/frameworks/raspi/#home-heating-app)
-* [Heat cut rule](/frameworks/raspi/#heat-cut)
+* [Home heating app](/archive/raspi-iot/#home-heating-app)
+* [Heat cut rule](/archive/raspi-iot/#heat-cut)
 
 ❌ Unresolved Problem : it happened few times in 2 years that a device starts spontaneously heating with full power after a sort of connection loss or self reset. Not funny when this happens in summer, especially when someone is not at home. No answer from the support.

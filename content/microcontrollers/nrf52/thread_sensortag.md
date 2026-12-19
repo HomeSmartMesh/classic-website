@@ -14,7 +14,6 @@ features:
 ---
 
 :button[]{link="/protocols/thread/" label="Protocols / Thread" }
-:button[]{link="/protocols/matter/" label="Protocols / Matter" }
 
 # Overview
 ![Overview](/images/thread_sensortag/sensortag_v1.1.webp)
@@ -93,7 +92,7 @@ This section includes instructions how to create an openthread dongle called `Ra
 ## Raspberry Pi Setup
 This section includes steps to install all needed services to run the SensorTag udp-v6 broadcast to mqtt, influxdb and grafana this also inlcudes the boarder router setup as intermediate step.
  
-:button[]{ link="/frameworks/raspi/#raspberry-pi-setup" label="raspberry pi setup"}
+:button[]{ link="/archive/raspi-iot/#raspberry-pi-setup" label="raspberry pi setup"}
 
 ## Zephyr Tag Firmware
 :button[]{ link="https://github.com/HomeSmartMesh/sdk-hsm-sensortag" label="Zephyr nRF-Connect SensorTag repo" icon="github" }

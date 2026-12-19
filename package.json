@@ -11,6 +11,7 @@
     "astro": "astro",
     "check:plans": "node scripts/check-plans.js",
     "check:photos": "node src/site-tools/photo-metadata.js",
+    "forwards": "node src/site-tools/forwards.js",
     "check:links": "node src/site-tools/check-links.js",
     "photos:strip": "node src/site-tools/photo-metadata.js --strip"
   },

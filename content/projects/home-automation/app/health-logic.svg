@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', sans-serif">
+<title id="t">How the Home API judges a device</title>
+<desc id="d">Five questions in order. The first no decides what the app says.</desc>
+<rect width="1000" height="560" rx="14" fill="#f6f8fa"/>
+<text x="30" y="36" font-size="14" fill="#57636f" text-anchor="start">Asked in this order</text>
+<text x="470" y="36" font-size="14" fill="#57636f" text-anchor="start">What the app says</text>
+<text x="730" y="36" font-size="14" fill="#57636f" text-anchor="start">What helps</text>
+<rect x="30" y="54" width="340" height="66" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="44" y="84" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Is Zigbee2MQTT running?</text>
+<text x="44" y="104" font-size="14" fill="#48525b" text-anchor="start">If not, nothing is known</text>
+<polyline points="370,87 470,87" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M470 87L461 82L461 92Z" fill="#7b8791"/>
+<text x="420" y="79" font-size="14" fill="#57636f" text-anchor="middle">no</text>
+<rect x="470" y="54" width="230" height="66" rx="8" fill="#fbeceb" stroke="#d9a39d"/>
+<text x="484" y="93" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Unknown</text>
+<text x="730" y="92" font-size="14" fill="#48525b" text-anchor="start">Start the service</text>
+<polyline points="120,120 120,142" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M120 142L115 133L125 133Z" fill="#7b8791"/>
+<text x="130" y="136" font-size="14" fill="#57636f" text-anchor="start">yes</text>
+<rect x="30" y="142" width="340" height="66" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="44" y="172" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Is the device in the network?</text>
+<text x="44" y="192" font-size="14" fill="#48525b" text-anchor="start">Compared with my own list</text>
+<polyline points="370,175 470,175" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M470 175L461 170L461 180Z" fill="#7b8791"/>
+<text x="420" y="167" font-size="14" fill="#57636f" text-anchor="middle">no</text>
+<rect x="470" y="142" width="230" height="66" rx="8" fill="#fbeceb" stroke="#d9a39d"/>
+<text x="484" y="181" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Join needed</text>
+<text x="730" y="180" font-size="14" fill="#48525b" text-anchor="start">Join it again</text>
+<polyline points="120,208 120,230" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M120 230L115 221L125 221Z" fill="#7b8791"/>
+<text x="130" y="224" font-size="14" fill="#57636f" text-anchor="start">yes</text>
+<rect x="30" y="230" width="340" height="66" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="44" y="260" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Did it describe itself fully?</text>
+<text x="44" y="280" font-size="14" fill="#48525b" text-anchor="start">Some sensors fall asleep halfway</text>
+<polyline points="370,263 470,263" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M470 263L461 258L461 268Z" fill="#7b8791"/>
+<text x="420" y="255" font-size="14" fill="#57636f" text-anchor="middle">no</text>
+<rect x="470" y="230" width="230" height="66" rx="8" fill="#fbeceb" stroke="#d9a39d"/>
+<text x="484" y="269" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Interview incomplete</text>
+<text x="730" y="268" font-size="14" fill="#48525b" text-anchor="start">Wake it, ask again</text>
+<polyline points="120,296 120,318" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M120 318L115 309L125 309Z" fill="#7b8791"/>
+<text x="130" y="312" font-size="14" fill="#57636f" text-anchor="start">yes</text>
+<rect x="30" y="318" width="340" height="66" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="44" y="348" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Window contact: heard within 3 h?</text>
+<text x="44" y="368" font-size="14" fill="#48525b" text-anchor="start">It reports on its own, also when closed</text>
+<polyline points="370,351 470,351" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M470 351L461 346L461 356Z" fill="#7b8791"/>
+<text x="420" y="343" font-size="14" fill="#57636f" text-anchor="middle">no</text>
+<rect x="470" y="318" width="230" height="66" rx="8" fill="#fbeceb" stroke="#d9a39d"/>
+<text x="484" y="357" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Last seen overdue</text>
+<text x="730" y="356" font-size="14" fill="#48525b" text-anchor="start">Battery, then radio</text>
+<polyline points="120,384 120,406" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M120 406L115 397L125 397Z" fill="#7b8791"/>
+<text x="130" y="400" font-size="14" fill="#57636f" text-anchor="start">yes</text>
+<rect x="30" y="406" width="340" height="66" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="44" y="436" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Is every value on time?</text>
+<text x="44" y="456" font-size="14" fill="#48525b" text-anchor="start">Late means 3 times over its limit</text>
+<polyline points="370,439 470,439" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M470 439L461 434L461 444Z" fill="#7b8791"/>
+<text x="420" y="431" font-size="14" fill="#57636f" text-anchor="middle">no</text>
+<rect x="470" y="406" width="230" height="66" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="484" y="445" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Heard within 15 min?</text>
+<polyline points="120,472 120,494" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M120 494L115 485L125 485Z" fill="#7b8791"/>
+<text x="130" y="488" font-size="14" fill="#57636f" text-anchor="start">yes</text>
+<rect x="30" y="494" width="340" height="40" rx="8" fill="#e3f1e6" stroke="#93c19f"/>
+<text x="44" y="520" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Fine</text>
+<polyline points="700,424 730,424" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M730 424L721 419L721 429Z" fill="#7b8791"/>
+<text x="740" y="420" font-size="14" fill="#1f2933" text-anchor="start" font-weight="600">yes: Reporting stopped</text>
+<text x="740" y="439" font-size="14" fill="#48525b" text-anchor="start">Send its settings again</text>
+<polyline points="585,472 585,514 730,514" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M730 514L721 509L721 519Z" fill="#7b8791"/>
+<text x="740" y="510" font-size="14" fill="#1f2933" text-anchor="start" font-weight="600">no: Field not updating</text>
+<text x="740" y="529" font-size="14" fill="#48525b" text-anchor="start">Check battery and radio</text>
+</svg>

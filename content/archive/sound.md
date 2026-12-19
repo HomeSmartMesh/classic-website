@@ -1,10 +1,17 @@
 ---
-title : Sound Processing
-description: "Mastering real time sound capture processing and generation on embedded processors"
 date: 2021-01-31T00:00:00+00:00
-order: 8
 image: "/images/sound/web_py_loop.png"
+order: 4
+title: Sound Processing
+description: Experiments with live sound in the browser, in Python and on STM32 and nRF52 boards
+tags: [Archive, STM32, nRF52, Audio]
+features: 
+- Experiments of 2021
+- Live sound between browser, Python and boards
 ---
+:::note{title="Archive"}
+Experiments of 2021, not continued. The boards were an STM32F411 Black Pill, STM32F407 boards and an nRF52840 dongle. The Black Pill part has its own repository, [black_pill_audio](https://github.com/STM32Libs/black_pill_audio).
+:::
 
 # web py loopback
 

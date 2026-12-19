@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 470" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', sans-serif">
+<title id="t">From the app to a device</title>
+<desc id="d">The app reaches the Home API through an HTTPS gateway. The API reaches Zigbee and Wi-Fi devices through the MQTT broker and the Hue lamps directly. Rules and history listen to the same broker.</desc>
+<rect width="1080" height="470" rx="14" fill="#f6f8fa"/>
+<rect x="236" y="52" width="610" height="392" rx="12" fill="#eaf1f9" stroke="#9db7d6"/>
+<text x="30" y="36" font-size="14" fill="#57636f" text-anchor="start">Clients</text>
+<text x="236" y="36" font-size="14" fill="#57636f" text-anchor="start">Server at home</text>
+<text x="890" y="36" font-size="14" fill="#57636f" text-anchor="start">Devices</text>
+<rect x="30" y="120" width="160" height="84" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="44" y="150" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Android app</text>
+<text x="44" y="170" font-size="14" fill="#48525b" text-anchor="start">asks every 12 s</text>
+<text x="44" y="188" font-size="14" fill="#48525b" text-anchor="start">while it is open</text>
+<rect x="30" y="222" width="160" height="66" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="44" y="252" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Web app</text>
+<text x="44" y="272" font-size="14" fill="#48525b" text-anchor="start">gets live events</text>
+<rect x="30" y="306" width="160" height="66" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="44" y="336" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">AI agents</text>
+<text x="44" y="356" font-size="14" fill="#48525b" text-anchor="start">through MCP</text>
+<rect x="258" y="162" width="104" height="84" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="272" y="201" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Gateway</text>
+<text x="272" y="221" font-size="14" fill="#48525b" text-anchor="start">HTTPS</text>
+<rect x="406" y="80" width="140" height="236" rx="8" fill="#cfe0f3" stroke="#7fa3cc"/>
+<text x="420" y="168" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Home API</text>
+<text x="420" y="188" font-size="14" fill="#48525b" text-anchor="start">one state</text>
+<text x="420" y="206" font-size="14" fill="#48525b" text-anchor="start">age of each value</text>
+<text x="420" y="224" font-size="14" fill="#48525b" text-anchor="start">checks</text>
+<text x="420" y="242" font-size="14" fill="#48525b" text-anchor="start">confirmation</text>
+<rect x="590" y="162" width="96" height="154" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="604" y="236" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">MQTT</text>
+<text x="604" y="256" font-size="14" fill="#48525b" text-anchor="start">broker</text>
+<rect x="728" y="162" width="104" height="66" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="742" y="192" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Zigbee</text>
+<text x="742" y="212" font-size="14" fill="#48525b" text-anchor="start">2MQTT</text>
+<rect x="406" y="360" width="140" height="66" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="420" y="390" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">SQLite</text>
+<text x="420" y="410" font-size="14" fill="#48525b" text-anchor="start">every command</text>
+<rect x="566" y="360" width="120" height="66" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="580" y="390" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Rules</text>
+<text x="580" y="410" font-size="14" fill="#48525b" text-anchor="start">window, fan…</text>
+<rect x="706" y="360" width="126" height="66" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="720" y="390" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">InfluxDB</text>
+<text x="720" y="410" font-size="14" fill="#48525b" text-anchor="start">history</text>
+<rect x="890" y="76" width="160" height="66" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="904" y="106" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Hue bridge</text>
+<text x="904" y="126" font-size="14" fill="#48525b" text-anchor="start">lamps</text>
+<rect x="890" y="162" width="160" height="66" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="904" y="192" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Zigbee</text>
+<text x="904" y="212" font-size="14" fill="#48525b" text-anchor="start">valves, sensors</text>
+<rect x="890" y="250" width="160" height="66" rx="8" fill="#ffffff" stroke="#c6ced6"/>
+<text x="904" y="280" font-size="16" fill="#1f2933" text-anchor="start" font-weight="600">Wi-Fi</text>
+<text x="904" y="300" font-size="14" fill="#48525b" text-anchor="start">sockets, lamps</text>
+<polyline points="190,184 258,184" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M258 184L249 179L249 189Z" fill="#7b8791"/>
+<path d="M190 184L199 189L199 179Z" fill="#7b8791"/>
+<polyline points="190,255 214,255 214,222 258,222" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M258 222L249 217L249 227Z" fill="#7b8791"/>
+<path d="M190 255L199 260L199 250Z" fill="#7b8791"/>
+<polyline points="190,339 238,339 384,339 384,290 406,290" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M406 290L397 285L397 295Z" fill="#7b8791"/>
+<path d="M190 339L199 344L199 334Z" fill="#7b8791"/>
+<polyline points="362,204 406,204" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M406 204L397 199L397 209Z" fill="#7b8791"/>
+<path d="M362 204L371 209L371 199Z" fill="#7b8791"/>
+<polyline points="546,109 890,109" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M890 109L881 104L881 114Z" fill="#7b8791"/>
+<path d="M546 109L555 114L555 104Z" fill="#7b8791"/>
+<polyline points="546,195 590,195" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M590 195L581 190L581 200Z" fill="#7b8791"/>
+<path d="M546 195L555 200L555 190Z" fill="#7b8791"/>
+<polyline points="686,195 728,195" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M728 195L719 190L719 200Z" fill="#7b8791"/>
+<path d="M686 195L695 200L695 190Z" fill="#7b8791"/>
+<polyline points="832,195 890,195" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M890 195L881 190L881 200Z" fill="#7b8791"/>
+<path d="M832 195L841 200L841 190Z" fill="#7b8791"/>
+<polyline points="686,283 890,283" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M890 283L881 278L881 288Z" fill="#7b8791"/>
+<path d="M686 283L695 288L695 278Z" fill="#7b8791"/>
+<polyline points="476,316 476,360" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M476 360L471 351L481 351Z" fill="#7b8791"/>
+<path d="M476 316L481 325L471 325Z" fill="#7b8791"/>
+<polyline points="626,316 626,360" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M626 360L621 351L631 351Z" fill="#7b8791"/>
+<path d="M626 316L631 325L621 325Z" fill="#7b8791"/>
+<polyline points="672,316 672,338 769,338 769,360" fill="none" stroke="#7b8791" stroke-width="1.7"/>
+<path d="M769 360L764 351L774 351Z" fill="#7b8791"/>
+</svg>

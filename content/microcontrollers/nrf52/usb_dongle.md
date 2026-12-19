@@ -7,7 +7,7 @@ date: 2021-02-14T08:00:00+00:00
 lastmod: 2021-02-14T08:00:00+00:00
 tags: [nRF52840, USB]
 features:
-    - board codename : PCA10056
+    - Board PCA10059
     - nRF52840
     - ARM M4 64 MHz
     - ROM 1024 KB, RAM 256 KB
@@ -56,7 +56,7 @@ features:
 :button[]{label="STL models zip" link="https://raw.githubusercontent.com/HomeSmartMesh/models/main/nrf/nRF52840_usb_pogo_top.zip" icon="download"}
 
 ## micro python
-:button[]{label="build micro python" link="/frameworks/upython/#config" }
+:button[]{label="build micro python" link="https://github.com/HomeSmartMesh/homesmartmesh.github.io/blob/main/archive/upython.md" }
 
 ## gallery
 ```yaml gallery

@@ -1,13 +1,17 @@
 ---
 title: Zephyr RTOS
-description: The linux style RTOS for microcontrollers
+description: Notes on tracing and debugging Zephyr on an nRF52840
+image: ./zephyr-systemview.webp
+tags: [nRF52840, Zephyr]
+features:
+- Tracing with SystemView
+- Debugging with Ozone
 date: 2021-02-20T08:00:00+00:00
 lastmod: 2021-02-20T08:00:00+00:00
 order: 5
 ---
 
 :button[]{link="/protocols/thread/" label="Thread Protocol"}
-:button[]{link="/protocols/matter/" label="Project Matter" }
 
 # Trace with with SystemView
 * [Segger SystemView](https://www.segger.com/products/development-tools/systemview/) : Real time OS Tracing

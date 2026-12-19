@@ -1,17 +1,21 @@
 ---
 title: Projects
-description: Complete builds that bring electronics, software and 3D printing together
+description: Things that were built and used at home
 order: 2
 image: ./nfc-whale/gallery/26-owl-on-the-whale.jpg
 ---
 
 # Projects
 
-Complete builds, from the first idea to something used at home.
-
 ```yaml cards
-- uid: projects.nfc-whale
+- uid: projects.home-automation
 - uid: robotics.rovi
-- uid: microcontrollers.nrf52.thread_sensortag
+- uid: projects.nfc-whale
+- uid: projects.retro-light
 - uid: web.home3d
+- uid: web.voronoi
+- uid: microcontrollers.nrf52.thread_sensortag
+- uid: protocols.ultrawideband
 ```
+
+Earlier work is in the [archive](/archive/).

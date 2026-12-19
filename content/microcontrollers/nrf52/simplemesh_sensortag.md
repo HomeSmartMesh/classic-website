@@ -15,8 +15,8 @@ features:
 - USB 2
 ---
 
-:button[]{link=/protocols/simple_mesh/ label="Networks / Simple Mesh" }
-:button[]{link=/frameworks/raspi/ label="Frameworks / Raspi IoT" }
+:button[]{link=/archive/simple-mesh/ label="Networks / Simple Mesh" }
+:button[]{link=/archive/raspi-iot/ label="Frameworks / Raspi IoT" }
 :button[]{link=https://www.tindie.com/products/wassfila/nrf52-mesh-sensor-node/ label="Tindie Product Page" icon="new" }
 
 # Concept

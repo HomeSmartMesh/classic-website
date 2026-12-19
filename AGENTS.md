@@ -26,6 +26,11 @@ Read [WORKFLOW.md](WORKFLOW.md) for the repository workflow contract.
   Fix reusable rendering behavior in the framework and adopt it here.
 - Keep scratch scripts, logs, screenshots and temporary builds under ignored
   `.tmp/`. Never create scratch files in the workspace root or plans folders.
+- Never delete a page. Retired work worth showing goes to `content/archive/` with a
+  notice, everything else to `archive/` with a row in its README. Copy a page to
+  `archive/` before a big rewrite, and add moved addresses to `forwards.json`.
+- Write links in lists, not in tables: the renderer mislabels every link that
+  follows a table with links.
 - Preserve originals and local work. Never run a content-fetch command as a
   build shortcut; the renderer CLI reads this workspace directly.
 - Quote Mermaid/PlantUML identifiers containing spaces, hyphens or special

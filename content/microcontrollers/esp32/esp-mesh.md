@@ -10,7 +10,7 @@ image: []
 ## Mesh Alternatives
 :button[]{link="/protocols/thread/" label="Thread"}
 :button[]{link="/protocols/zigbee/" label="Zigbee" }
-:button[]{link="/protocols/simple_mesh/" label="Simple Mesh" }
+:button[]{link="/archive/simple-mesh/" label="Simple Mesh" }
 
 # Github repo
 :button[]{link="https://github.com/ESP32Home/ESPMeshWrapper" icon="github" label="Github repo"}

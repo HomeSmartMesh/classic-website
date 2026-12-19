@@ -1,16 +1,20 @@
 ---
 title: Simple Mesh
-order: 3
-description: "A simpler, more efficient alternative to Z-x, BL-x, Thread, standard RF protocols. Open source SW is provided for custom and off the shelf nRF SoC tags and dongles."
-lead: "A simpler, more efficient alternative to Z-x, BL-x, Thread, standard RF protocols. Open source SW is provided for custom and off the shelf nRF SoC tags and dongles."
 date: 2020-10-06T08:48:57+00:00
 lastmod: 2021-02-14T08:00:00+00:00
 image: /images/nRF52_mesh.png
-features:
-    - A simpler, more efficient alternative to Z-x, BL-x, Thread, standard RF protocols.
-    - Custom HW but also SW for nRF SoC tags and dongles on the market.
 
+order: 1
+tags: [Archive, nRF52, Radio]
+description: My own radio mesh network for nRF52 chips, in use at home for about seven years
+features: 
+- In use from 2018 for about seven years
+- Own protocol, no pairing, every node can repeat
+- Tested with 300 packets per second
 ---
+:::note{title="Archive"}
+No longer in use. Simple Mesh carried the sensor readings of my home from 2018 for about seven years. Zigbee sensors do this job today, see [Home Automation](/projects/home-automation/). The text below is from that time.
+:::
 
 # Simple Mesh Overview
 A simpler, more efficient alternative to Z-x, BL-x, Thread, standard RF protocols. Open source SW is provided for custom and off the shelf nRF SoC tags and dongles.

@@ -11,8 +11,7 @@ features:
 ---
 
 :button[]{link="/microcontrollers/nrf52/thread_sensortag/" label="Thread SensorTag"}
-:button[]{link="/frameworks/zephyr/" label="Zephyr RTOS"}
-:button[]{link="/protocols/matter/" label="Project Matter"}
+:button[]{link="/microcontrollers/nrf52/zephyr/" label="Zephyr RTOS"}
 
 # Overview
 ![Openthread Environment](./openthread-environment-1.1.svg)
@@ -523,7 +522,6 @@ ClientList can not open the Predefined Topic List.     /etc/predefinedTopic.conf
 # Build with Matter Node
 As the `Matter Protocol` can run over `Thread`, it is possible to connect Matter applications.
 
-:button[]{link="/protocols/matter/" label="More about Project Matter"}
 
 # Command Line Interface
 

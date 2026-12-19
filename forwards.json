@@ -1,0 +1,20 @@
+{
+  "/frameworks/": "/microcontrollers/",
+  "/frameworks/home_assistant/": "/projects/home-automation/",
+  "/frameworks/raspi-iot/": "/archive/raspi-iot/",
+  "/frameworks/raspi/": "/archive/raspi-iot/",
+  "/frameworks/upython/": "/microcontrollers/nrf52/usb_dongle/",
+  "/frameworks/zephyr/": "/microcontrollers/nrf52/zephyr/",
+  "/networks/nrf/": "/archive/simple-mesh/",
+  "/networks/thread/": "/protocols/thread/",
+  "/networks/ultrawideband/": "/protocols/ultrawideband/",
+  "/networks/zigbee/": "/protocols/zigbee/",
+  "/other/": "/archive/",
+  "/other/sound/": "/archive/sound/",
+  "/protocols/matter/": "/protocols/thread/",
+  "/protocols/simple_mesh/": "/archive/simple-mesh/",
+  "/robotics/roborock/": "/archive/roborock/",
+  "/robotics/rover/": "/archive/rover/",
+  "/web/astro-home/": "/projects/home-automation/",
+  "/web/home-next/": "/archive/raspi-iot/"
+}

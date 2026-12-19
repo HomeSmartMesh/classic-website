@@ -20,15 +20,26 @@ The evidence for every page is in [survey.md](survey.md).
 
 ## New structure
 
-![Nine menu entries become five. Projects from four sections meet in one, and protocol pages shrink to notes with own results.](structure.svg)
+![Nine menu entries become six. Projects from four sections meet in one, protocol pages shrink to notes with own results, and retired work gets an archive.](structure.svg)
 
 | Menu | Rule for a page |
 | --- | --- |
-| Home | Two sentences on what this is, then six projects |
+| Home | A few sentences on what connects the projects, then the seven projects |
 | Projects | Something that was built and used. Shows its years and whether it is active or finished |
 | Notes | Contains an own measurement, a fault that was found, or a working setup. Says when it was last checked |
 | Boards | One table of all boards used. A board gets its own page only with own code or results |
 | 3D Printing | Unchanged |
+| Archive | No longer in use, but worth showing. Starts with a notice that says so |
+
+### Three places for a page
+
+| Place | For |
+| --- | --- |
+| `content/`, outside `archive` | In use, or finished and still worth building |
+| `content/archive/` | Published archive: history, marked as such |
+| `archive/` | Not on the website, kept for memory. Readable on GitHub, because the repository is public |
+
+Before a big rewrite the old version of the page goes to `archive/`. Nothing is deleted. Every moved address is listed in `forwards.json`, and the build writes a small forwarding page for it.
 
 ## Projects to show
 
@@ -47,13 +58,13 @@ Stars were read from GitHub on 2026-12-19.
 ## Phases
 
 1. **Repair.** Contact button, internal links, photo metadata, spelling. Add a check to CI that fails on a broken internal link, on a photo with metadata, and on an image over 1 MB.
-2. **Projects.** Write Home automation, update Rovi and Home 3D, join the sensor tags. New home page.
-3. **Clean up.** Remove, join and shorten pages as listed in the survey. Every removed address gets a small forwarding page under `public/`, because GitHub repositories link here. Test one first, the engine has no redirects of its own.
-4. **Notes.** Rework Zigbee first, then the others.
+2. **Home automation, home page, archive.** New page for the home automation system, short home page, retired pages moved to one of the two archives, forwarding for old addresses.
+3. **Projects.** Join the sensor tags, update Rovi and Home 3D, shorten Voronoi and UWB.
+4. **Notes and boards.** Zigbee field notes first. Thread becomes "how I integrated Thread at home". Then Zephyr, ESP-NOW and the Boards table.
 5. **Media.** Smaller copies and the import step below.
 6. **Layout.** Hand over to `astro-huge-doc`.
 
-Phases 1 and 2 bring most of the value. Each phase can be published alone.
+Each phase is reviewed on the local preview and published alone.
 
 ## Zigbee as field notes
 
@@ -102,11 +113,13 @@ For this repository: photos instead of logos on cards, one sentence instead of f
 
 - **OP-1:** Show the documentation engine and the agent workbenches (`electro-context`, `cad-context`) as projects? `astro-examples` has 232 stars and `astro-big-doc` 66, but the site never mentions them. Proposal: one page "How this is made", after phase 2.
 - **OP-2:** Rewrite the Git history after phase 5? It shrinks the clone, but every existing clone has to be replaced. Proposal: yes, once.
-- **OP-3:** Is the Roborock with Valetudo still in use? If yes, it becomes a section of Home automation. If not, the page goes.
+- **OP-3, decided 2026-12-19:** Roborock, Simple Mesh and Sound are history and go to the published archive. Matter, Home Assistant and MicroPython leave the website. Thread stays in a shorter form.
+- **OP-4:** For `astro-huge-doc`: links inside a table are not counted, so every later link on that page shows the text of another link. Until it is fixed, use a list when a table would hold links.
 
 ## Exit checks
 
 - The crawl finds no broken internal link, and every removed address forwards.
-- The home page shows only projects, and each has a photo, years and a state.
+- The home page shows only the projects, and each has a photo, years and a state.
+- No page presents retired work as current.
 - No page only summarizes public documentation.
 - No published photo has location data. The media are below 80 MB.

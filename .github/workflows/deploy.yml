@@ -76,6 +76,9 @@ jobs:
       - name: Verify responsive image artifact
         run: node scripts/check-image-previews.js dist
 
+      - name: Write forwarding pages
+        run: npm run forwards dist
+
       - name: Check internal links
         run: npm run check:links dist
 

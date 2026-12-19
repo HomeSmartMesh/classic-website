@@ -6,6 +6,8 @@ Based on all 77 content pages, a crawl of the live site, a request to each of it
 
 **Keep** means only repairs. **Forward** means the page goes and its address leads to the named page.
 
+The table shows the first assessment. The decisions made afterwards are in [plan.md](plan.md), mainly: nothing is deleted, and retired pages go to one of two archives.
+
 | Page | Decision | Reason or what to save |
 | --- | --- | --- |
 | `home` | Rewrite | Essay from 2020 below the cards |

@@ -1,16 +1,19 @@
 ---
 title: Raspi IoT
 description: raspberry pi server for home automation. For developers, startups, students and hobbyist who want to understand the basics of home automation and IoT and use it for their own projects and products. Networks devices using Thread, Zigbee, wifi are are centralized with mqtt then controlled with servies based on python and node.js scripts interacting with web apps as user Front End.
-order: 1
 date: 2020-10-06T08:48:57+00:00
 lastmod: 2021-02-14T08:00:00+00:00
 image: ./raspi_iot.png
-tags: [Framework]
-features:
-- Learning examples using as few dependencies as possible
-- Sensors to MQTT to influx to Grafana.
-- Multiple Python and Node.js standalone services
+order: 2
+tags: [Archive, Raspberry Pi, MQTT]
+features: 
+- The home around 2021
+- Small Python and Node.js services
+- Sensors to MQTT, InfluxDB and Grafana
 ---
+:::note{title="Archive"}
+This is how my home worked around 2021. Some services still run, most were replaced. The current system is on the page [Home Automation](/projects/home-automation/).
+:::
 
 :button[]{label="github repo" link="https://github.com/HomeSmartMesh/raspi" target="_blank" height="170"}
 

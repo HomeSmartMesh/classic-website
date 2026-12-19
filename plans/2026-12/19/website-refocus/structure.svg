@@ -2,7 +2,7 @@
 <rect width="960" height="620" fill="#fbfbf9"/>
 <text x="40" y="44" font-size="20" font-weight="600" fill="#20262d">Menu of the website</text>
 <text x="40" y="78" font-size="14" fill="#5a646e">Today, nine entries</text>
-<text x="540" y="78" font-size="14" fill="#5a646e">New, five entries</text>
+<text x="540" y="78" font-size="14" fill="#5a646e">New, six entries</text>
 <path d="M340 119.0 C430 119.0 450 119.0 534 119.0" fill="none" stroke="#7b8791" stroke-width="1.5"/><path d="M532 115.0 L540 119.0 L532 123.0 Z" fill="#7b8791"/>
 <path d="M340 175.0 C430 175.0 450 175.0 534 175.0" fill="none" stroke="#7b8791" stroke-width="1.5"/><path d="M532 171.0 L540 175.0 L532 179.0 Z" fill="#7b8791"/>
 <path d="M340 231.0 C430 231.0 450 231.0 534 231.0" fill="none" stroke="#7b8791" stroke-width="1.5"/><path d="M532 227.0 L540 231.0 L532 235.0 Z" fill="#7b8791"/>
@@ -20,22 +20,25 @@
 <rect x="40" y="432" width="300" height="46" rx="6" fill="#f1dcda" stroke="#b9c1c8"/><text x="54" y="452" font-size="14" font-weight="600" fill="#20262d">Other</text><text x="54" y="469" font-size="12" fill="#48525b">Sound</text>
 <rect x="40" y="488" width="300" height="46" rx="6" fill="#f6e9cf" stroke="#b9c1c8"/><text x="54" y="508" font-size="14" font-weight="600" fill="#20262d">Microcontrollers</text><text x="54" y="525" font-size="12" fill="#48525b">32 pages</text>
 <rect x="40" y="544" width="300" height="46" rx="6" fill="#e6efe0" stroke="#b9c1c8"/><text x="54" y="564" font-size="14" font-weight="600" fill="#20262d">3D Printing</text><text x="54" y="581" font-size="12" fill="#48525b">9 models</text>
-<text x="352" y="460.0" font-size="12" fill="#8a3a34">removed</text>
+<path d="M340 455.0 C430 455.0 450 455.0 534 455.0" fill="none" stroke="#7b8791" stroke-width="1.5"/><path d="M532 451.0 L540 455.0 L532 459.0 Z" fill="#7b8791"/>
+<rect x="540" y="432" width="380" height="46" rx="6" fill="#e8e8e4" stroke="#b9c1c8"/>
+<text x="556" y="452" font-size="14" font-weight="600" fill="#20262d">Archive</text>
+<text x="556" y="469" font-size="12" fill="#48525b">Simple Mesh, Raspi IoT, Roborock, Rover, Sound</text>
 <rect x="540" y="96" width="380" height="46" rx="6" fill="#dbe7f5" stroke="#b9c1c8"/>
 <text x="556" y="116.0" font-size="14" font-weight="600" fill="#20262d">Home</text>
-<text x="556" y="133.0" font-size="12" fill="#48525b">Two sentences, six projects</text>
-<rect x="540" y="152" width="380" height="214" rx="6" fill="#dbe7f5" stroke="#b9c1c8"/>
-<text x="556" y="247.5" font-size="14" font-weight="600" fill="#20262d">Projects</text>
-<text x="556" y="264.5" font-size="12" fill="#48525b">Home automation · Rovi · NFC Whale · Home 3D</text>
-<text x="556" y="281.5" font-size="12" fill="#48525b">Voronoi editor · Sensor tags · UWB positioning</text>
-<rect x="540" y="376" width="380" height="102" rx="6" fill="#f1dcda" stroke="#b9c1c8"/>
-<text x="556" y="415.5" font-size="14" font-weight="600" fill="#20262d">Notes</text>
-<text x="556" y="432.5" font-size="12" fill="#48525b">Zigbee field notes first, then</text>
-<text x="556" y="449.5" font-size="12" fill="#48525b">Thread, Zephyr tracing, ESP-NOW</text>
+<text x="556" y="133.0" font-size="12" fill="#48525b">A few sentences, seven projects</text>
+<rect x="540" y="152" width="380" height="158" rx="6" fill="#dbe7f5" stroke="#b9c1c8"/>
+<text x="556" y="219.5" font-size="14" font-weight="600" fill="#20262d">Projects</text>
+<text x="556" y="236.5" font-size="12" fill="#48525b">Home automation · Rovi · NFC Whale · Home 3D</text>
+<text x="556" y="253.5" font-size="12" fill="#48525b">Voronoi editor · Sensor tags · UWB positioning</text>
+<rect x="540" y="320" width="380" height="102" rx="6" fill="#f1dcda" stroke="#b9c1c8"/>
+<text x="556" y="359.5" font-size="14" font-weight="600" fill="#20262d">Notes</text>
+<text x="556" y="376.5" font-size="12" fill="#48525b">Zigbee field notes first, then</text>
+<text x="556" y="393.5" font-size="12" fill="#48525b">Thread, Zephyr tracing, ESP-NOW</text>
 <rect x="540" y="488" width="380" height="46" rx="6" fill="#f6e9cf" stroke="#b9c1c8"/>
 <text x="556" y="508.0" font-size="14" font-weight="600" fill="#20262d">Boards</text>
 <text x="556" y="525.0" font-size="12" fill="#48525b">One table, pages only with own results</text>
 <rect x="540" y="544" width="380" height="46" rx="6" fill="#e6efe0" stroke="#b9c1c8"/>
 <text x="556" y="564.0" font-size="14" font-weight="600" fill="#20262d">3D Printing</text>
 <text x="556" y="581.0" font-size="12" fill="#48525b">Unchanged, smaller pictures</text>
-<text x="40" y="608" font-size="12" fill="#5a646e">UWB goes from Protocols to Projects, sensor tags from Microcontrollers. Zephyr goes to Notes. Removed addresses forward to the page that replaces them.</text></svg>
+<text x="40" y="608" font-size="12" fill="#5a646e">UWB and the sensor tags move to Projects. Raspi, Simple Mesh, Rover and Roborock move to Archive. Old addresses forward to the new ones.</text></svg>

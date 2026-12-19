@@ -9,6 +9,7 @@ import http from 'node:http';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {brokenLinks} from './check-links.js';
+import {writeForwards} from './forwards.js';
 import {pagesResolver} from './pages-path.js';
 
 const ROOT = fileURLToPath(new URL('../../', import.meta.url));
@@ -45,6 +46,7 @@ function build() {
                 console.error(`${log.slice(-3000)}\nBuild failed. The last good version stays online.`);
                 return done(false);
             }
+            try { writeForwards(next); } catch (error) { console.error(`${error.message} The last good version stays online.`); return done(false); }
             const site = path.join(OUT, 'site');
             rmSync(site, {recursive: true, force: true, maxRetries: 10, retryDelay: 200});
             renameSync(next, site);
@@ -86,5 +88,6 @@ if (!process.argv.includes('--once')) {
     for (const folder of ['content', 'public']) {
         watch(path.join(ROOT, folder), {recursive: true}, (_, name) => { if (name !== 'menu.json') changed(); }); // the engine writes menu.json
     }
+    watch(path.join(ROOT, 'forwards.json'), changed);
 }
 run();
