@@ -24,7 +24,7 @@ toc: false
 ```
 
 # Get in touch
-:button[]{ label="Home Smart Mesh - Discussions" link="https://github.com/HomeSmartMesh/website/discussions" icon="github" }
+:button[]{ label="Home Smart Mesh - Discussions" link="https://github.com/HomeSmartMesh/home-automation/discussions" icon="github" }
 
 # Gallery
 

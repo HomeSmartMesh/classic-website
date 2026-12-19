@@ -119,7 +119,7 @@ cd connectedhomeip
 The above diagram taken from the CHIP repo link in the button below, shows the integration of a CHIP application on top of the nRF Connect SDK.
 
 The MPSL is only required if needed to combine both bluetooth and Thread. Also the softDevice is only needed for bluetooth but not for Thread.
-:button[]{link="https://github.com/project-chip/connectedhomeip/blob/master/docs/guides/nrfconnect_platform_overview.md" label="Reference in github CHIP repo" icon="github" }
+:button[]{link="https://github.com/project-chip/connectedhomeip/tree/master/docs/platforms/nrf" label="Reference in github CHIP repo" icon="github" }
 
 :::Tip
 Note that `zephyr` and `connectedhomeip` will be managed as ncs dependencies with west from `nrf/west.yml`
@@ -512,11 +512,11 @@ In order to facilitate the creation, an url is provided where the string to be c
 https://dhrishi.github.io/connectedhomeip/qrcode.html?data=CH%3AI34DV%2A-00%200C9SS0
 ## using an Android App
 
-:button[]{ link="https://github.com/project-chip/connectedhomeip/blob/master/docs/guides/nrfconnect_android_commissioning.md" label="github readme" icon="github" }
+:button[]{ link="https://github.com/project-chip/connectedhomeip/tree/master/docs/platforms/nrf" label="github readme" icon="github" }
 
 # FAQ - Discussion
 If you need support, want to ask a question or suggest an idea, you can join the discussion on the forum
-:button[]{ label="Home Smart Mesh - Discussions" link="https://github.com/HomeSmartMesh/website/discussions" icon="github" }
+:button[]{ label="Home Smart Mesh - Discussions" link="https://github.com/HomeSmartMesh/home-automation/discussions" icon="github" }
 
 :::details{summary="Is CHIP yet another invention to push consumers into buing new products ?"}
 * I do not think so. If existing devices have their own gateway and consumers already have them, there's no need to update.

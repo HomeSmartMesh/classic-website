@@ -87,7 +87,7 @@ In this Figure from the `Zigbee Pro 2015 Page2`, We see the multiple layers, mai
 
 ZBOSS 3.0 and 2.1 are independent, portable, high-performance Zigbee® software protocol stacks
 
-:button[]{link="https://dsr-zboss.com/" label="dsr-zboss.com" }
+:button[]{link="https://dsr-iot.com" label="dsr-zboss.com" }
 
 ### Nordic integration
 
@@ -210,7 +210,7 @@ Unfortunately not supported by Zigbee2mqtt, but there's chance in case they move
 </br>
 :button[]{link="https://eurotronic.org/produkte/zigbee-heizkoerperthermostat/spirit-zigbee/" label="Product page" }
 
-* [User Manual](https://eurotronic.org/wp-content/uploads/2019/01/Spirit_ZigBee_BAL_web_DE_view_V9.pdf) including details about the used clusters and attributes
+* User Manual including details about the used clusters and attributes
 
 usefull commands
 ```bash

@@ -16,7 +16,7 @@ features:
 
 # Valetudo
 
-:button[]{label="install" link="https://valetudo.cloud/pages/installation/roborock.html" icon="new" }
+:button[]{label="install" link="https://valetudo.cloud/" icon="new" }
 
 ## Home menu
 ![valetudo_home](/images/robotics/valetudo_home.png)
@@ -107,7 +107,7 @@ If you need support, want to ask a question or suggest an idea, you can join the
 :button[]{label="Home Smart Mesh - Discussions" link="https://github.com/HomeSmartMesh/raspi/discussions" icon="github" }
 
 * see also
-:button[]{label="Valetudo FAQ Page" link="https://valetudo.cloud/pages/faq.html" icon="new" }
+:button[]{label="Valetudo FAQ Page" link="https://valetudo.cloud/" icon="new" }
 
 :::details{summary="Can I install Valetudo on a new robot ?"}
 No, only Gen1 and Gen2 of Roborock are supported.

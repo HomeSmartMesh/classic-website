@@ -357,7 +357,7 @@ Given the non perfect placement of the tag and anchors, a more precise measure o
 ```
 :::
 
-:button[]{label="ping diagnositc database 2021.07.17 17-26-01" link="/data/tag_four_ping 2021.07.17 17-26-01.json.zip" icon="download" }
+:button[]{label="ping diagnositc database 2021.07.17 17-26-01" link="/data/tag_four_ping%202021.07.17%2017-26-01.json.zip" icon="download" }
 
 ## Features
 * Using west with a connected zephyr version dependency and a deca driver integration that can be enabled with the flag `CONFIG_DW1000=y`

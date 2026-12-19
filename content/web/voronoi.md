@@ -20,7 +20,7 @@ https://voronoi-editor.web.app/
 :button[]{link="https://github.com/WebSVG/voronoi" label="Voronoi generator webapp Github Repo"  icon="github" }
 
 # 3d printing
-:button[]{link="/docs/3dprinting/voronoi" label="Voronoi STL Models"}
+:button[]{link="/3dprinting/voronoi/" label="Voronoi STL Models"}
 
 # Description
 Parametric Voronoi generator with real time editing and SVG export
@@ -227,4 +227,4 @@ node dependencies are not required to serve the project locally, but only to ref
 * Bezier curves https://pomax.github.io/bezierinfo/
 * Closest point on path approximation : https://bl.ocks.org/mbostock/8027637
 * https://docs.w3cub.com/svg/
-* [SVG Displacement map](https://docs.w3cub.com/svg/element/fedisplacementmap/)
+* [SVG Displacement map](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/feDisplacementMap)

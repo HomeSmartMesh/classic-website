@@ -11,7 +11,7 @@ features:
     - UWB DWM1001C Module
 ---
 
-:button[]{link="/networks/ultrawideband/" label="Networks / Ultra Wide Band RTLS" }
+:button[]{link="/protocols/ultrawideband/" label="Networks / Ultra Wide Band RTLS" }
 
 # Development Board
 :image[]{src="./DWM1001_DevKit.png" width="250" center}
@@ -54,7 +54,7 @@ The product page includes datasheets, schematics, firmware,...
 
 # Application
 
-:button[]{link="/networks/ultrawideband#mesh-positioning-framework" label="Mesh Positioning Framework" }
+:button[]{link="/protocols/ultrawideband/#mesh-positioning-framework" label="Mesh Positioning Framework" }
 
 # 3d printed box for 18650 battery
 ![08a UWB 18650 battery](./uwb_devkit/08a_UWB_18650_battery.png)
@@ -72,7 +72,7 @@ dir: ./uwb_devkit
 # FAQ - Discussion
 
 * Support is available on the [official forum](https://decaforum.decawave.com/). Reviews, experience exchange and ideas related to this page content can be discussed in the forum category
-:button[]{link="https://github.com/HomeSmartMesh/website/discussions" icon="github" label="Home Smart Mesh - UWB General"}
+:button[]{link="https://github.com/HomeSmartMesh/home-automation/discussions" icon="github" label="Home Smart Mesh - UWB General"}
 :button[]{link="https://github.com/nRFMesh/sdk-uwb-zephyr/discussions" icon="github" label="Home Smart Mesh - UWB nRF52 Zephyr"}
 
 :::details{summary="How difficult is it to setup a demo ?"}

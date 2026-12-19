@@ -7,7 +7,7 @@ image: ./Voronoi cells.jpg
 ---
 # Webapp
 
-:button[]{link="/applications/voronoi" label="Voronoi Generator Tool"}
+:button[]{link="/web/voronoi/" label="Voronoi Generator Tool"}
 
 ## Cells Circle
 

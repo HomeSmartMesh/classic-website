@@ -5,7 +5,7 @@ order: 1
 date: 2020-10-06T08:48:57+00:00
 lastmod: 2021-02-14T08:00:00+00:00
 image: ./raspi_iot.png
-tags: [Framewrok]
+tags: [Framework]
 features:
 - Learning examples using as few dependencies as possible
 - Sensors to MQTT to influx to Grafana.
@@ -15,7 +15,7 @@ features:
 :button[]{label="github repo" link="https://github.com/HomeSmartMesh/raspi" target="_blank" height="170"}
 
 # Home Webapp
-This `mobile first` webapp from the [web/home-next](https://github.com/HomeSmartMesh/raspi/tree/master/web/home-next) directory is based on [next.js](https://nextjs.org/), [react](https://reactjs.org/), [Material UI](https://mui.com/) and [MQTT.js](https://github.com/mqttjs/MQTT.js#readme). All of the features are running on a raspberry pi as a server with services from a deployed instance of this repo.
+This `mobile first` webapp from the [web/home-next](https://github.com/HomeSmartMesh/home-automation/tree/997c66396d9bf7359b01c5995b3366e7b6aea206/web/home-next) directory is based on [next.js](https://nextjs.org/), [react](https://reactjs.org/), [Material UI](https://mui.com/) and [MQTT.js](https://github.com/mqttjs/MQTT.js#readme). All of the features are running on a raspberry pi as a server with services from a deployed instance of this repo.
 
 ![home next](/images/home-next.gif)
 
@@ -58,22 +58,22 @@ This `mobile first` webapp from the [web/home-next](https://github.com/HomeSmart
 * x to mqtt
   * Thread UDP to mqtt : [thread_tags](#thread_tags)
   * Zigbee2mqtt : https://www.zigbee2mqtt.io/
-  * nrf2mqtt : [github nRF52_Mesh nrf_mesh](https://github.com/nRFMesh/nRF52_Mesh/tree/master/raspi/nrf_mesh)
-  * miflora2mqtt : https://github.com/RaymondMouthaan/miflora-mqtt-daemon
+  * nrf2mqtt : [github nRF52_Mesh nrf_mesh](https://github.com/HomeSmartMesh/home-automation/tree/7f7b002e55121a08b78ccbcd03a103cdd8b3c4c6/py/nrf_mesh)
+  * miflora2mqtt
   * telegram bots2mqtt : [js/telegraf](https://github.com/HomeSmartMesh/raspi/tree/master/js/telegraf) based on https://github.com/telegraf/telegraf
 * automation services
   * Light control : [py/hue](https://github.com/HomeSmartMesh/raspi/tree/master/py/hue)
   * Phantom Load cut : [js/pc_control](https://github.com/HomeSmartMesh/raspi/tree/master/js/pc_control)
   * Heat cut : [py/heating](https://github.com/HomeSmartMesh/raspi/tree/master/py/heating)
-  * Home status : [py/home_status](https://github.com/HomeSmartMesh/raspi/tree/master/py/home_status)
-  * Roborock button : [py/hover](https://github.com/HomeSmartMesh/raspi/tree/master/py/hover)
+  * Home status : [py/home_status](https://github.com/HomeSmartMesh/home-automation/tree/caa6b920cc95d8b22615a5ef3be64c05cf9fdf71/py/home_status)
+  * Roborock button : [py/hover](https://github.com/HomeSmartMesh/home-automation/tree/3435f7549bcc1e5cc4e77d68e4a353ece44d882a/py/hover)
 * user interface
   * 3D webapp : https://github.com/HomeSmartMesh/smart_home_3d_webapp
-  * Led panel : [js/leds_panel](https://github.com/HomeSmartMesh/raspi/tree/master/js/leds_panel)
-  * Bed heating : [js/bed_heating](https://github.com/HomeSmartMesh/raspi/tree/master/js/bed_heating)
+  * Led panel : [js/leds_panel](https://github.com/HomeSmartMesh/home-automation/tree/5dd3307ef7abe113e3a477076f4f64030175c7a2/js/leds_panel)
+  * Bed heating : [js/bed_heating](https://github.com/HomeSmartMesh/home-automation/tree/5dd3307ef7abe113e3a477076f4f64030175c7a2/js/bed_heating)
   * Roborock Chat : [js/telegraf/hover_poll.js](https://github.com/HomeSmartMesh/raspi/blob/master/js/telegraf/hover_poll.js)
 * others
-  * graphql sensors : experimental service, details in [js/graphql](https://github.com/HomeSmartMesh/raspi/blob/master/js/graphql/readme.md)
+  * graphql sensors : experimental service, details in [js/graphql](https://github.com/HomeSmartMesh/home-automation/blob/cc43d1f4ae37d36b5c4967f6281f714be54e7c51/js/graphql/readme.md)
 
 
 ## raspberry pi setup
@@ -146,7 +146,7 @@ see [Home Webapp](#home-webapp) above.
 ## Meta website
 [meta website](/images/meta_website.png)
 
-:button[]{link="https://github.com/HomeSmartMesh/raspi/tree/master/web/overview" label="website source code"}
+:button[]{link="https://github.com/HomeSmartMesh/home-automation/tree/c0001a9962d0a627e0668bb283a99db7f9611226/web/overview" label="website source code"}
 
 ### What is it ?
 * Hugo : a website as easy to customise as writing markdown
@@ -257,7 +257,7 @@ The control of the heating has a feedback that ensures the execution of the comm
 
 ### python heat windows monitor
 
-1. adjust your mqtt configuration in [config.json](https://github.com/HomeSmartMesh/raspi/blob/master/heat/config.json)
+1. adjust your mqtt configuration in `config.json`
 2. adjust the eurotronic heater topic and apertures (apertures are the contact sensors list)
 ```json
     "heatings":{
@@ -301,7 +301,7 @@ zig/living heat {
 ## Bed Heating app
 :image[]{src="/images/bed_heating.png" width="400" }
 
-* web app : [js/bed_heater](https://github.com/HomeSmartMesh/raspi/tree/master/js/bed_heating)
+* web app : [js/bed_heater](https://github.com/HomeSmartMesh/home-automation/tree/5dd3307ef7abe113e3a477076f4f64030175c7a2/js/bed_heating)
 
 ### Bed Heating hardware
 :image[]{src="/images/esp_32_bed_heater.png" width="200" }
@@ -380,7 +380,7 @@ zig/living heat {
 
 :image[]{src="./dumb_to_smart.png" width="600"}
 
-:button[]{link="/3dprinting/light-switch-cover/" label="3D print a Smart Switch Cover"}
+:button[]{link="/3dprinting/light_switch_cover/" label="3D print a Smart Switch Cover"}
 
 ## Phantom Load cut
 * Some home devices especially device clusters such as TV sets and surroundings or PC and surroundings do have a significant cumulated power usage when in a standby mode.
@@ -410,7 +410,7 @@ zig/living heat {
 :image[]{src="/images/shelly_status.png" width="150"}
 ![Home Status](/images/home_status.png)
 
-< new_button href="https://github.com/HomeSmartMesh/raspi/tree/master/py/home_status" text="home status service (Github repo)" >
+< new_button href="https://github.com/HomeSmartMesh/home-automation/tree/caa6b920cc95d8b22615a5ef3be64c05cf9fdf71/py/home_status" text="home status service (Github repo)" >
 
 * Leaving home, in a hurry, no time to walk through the house or to start smartphone apps to know if the heating is forgotten in one room or if a window is left open in another.
 * With this script, you see the home status right next to the house door before leaving
@@ -437,16 +437,16 @@ Below are the control URLs to turn led color on and off
 :::
 
 :image[]{src="./cover_switch_socket.png" width="400" }
-:button[]{link="/3dprinting/light-switch-cover/" label="3D print a Light Switch Cover"}
+:button[]{link="/3dprinting/light_switch_cover/" label="3D print a Light Switch Cover"}
 
 ## Roborock button
-As Roborock [valetudo](https://github.com/Hypfer/Valetudo) provides an mqtt interface, all it takes is this script [py/hover](https://github.com/HomeSmartMesh/raspi/tree/master/py/hover) to order cleaning of a room or a section with a click on an aquara zigbee button.
+As Roborock [valetudo](https://github.com/Hypfer/Valetudo) provides an mqtt interface, all it takes is this script [py/hover](https://github.com/HomeSmartMesh/home-automation/tree/3435f7549bcc1e5cc4e77d68e4a353ece44d882a/py/hover) to order cleaning of a room or a section with a click on an aquara zigbee button.
 
 ## zigbee
 ### graphview
 * Github repo directory
 
-:button[]{link="https://github.com/HomeSmartMesh/raspi/tree/master/zigbee/graph_view" label="zigbee/graph_view" icon="github"}
+:button[]{link="https://github.com/HomeSmartMesh/home-automation/tree/1a2df69d5f8bf1f9f6b706c615f700db45922a25/zigbee/graph_view" label="zigbee/graph_view" icon="github"}
 
 * js library used to generate SVG from graph
 

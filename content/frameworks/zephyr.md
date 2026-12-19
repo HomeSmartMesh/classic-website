@@ -7,7 +7,7 @@ order: 5
 ---
 
 :button[]{link="/protocols/thread/" label="Thread Protocol"}
-:button[]{link="/docs/frameworks/chip/" label="Project Matter" }
+:button[]{link="/protocols/matter/" label="Project Matter" }
 
 # Trace with with SystemView
 * [Segger SystemView](https://www.segger.com/products/development-tools/systemview/) : Real time OS Tracing
@@ -150,4 +150,4 @@ void main(void)
 ```
 :::
 
-:button[]{label="pio zephyr log example" link="https://github.com/HomeSmartMesh/nrf52_thread_sensortag/tree/main/firmware/pio_zephyr_blink" icon="github" }
+:button[]{label="pio zephyr log example" link="https://github.com/HomeSmartMesh/nrf52_thread_sensortag/tree/main/firmware/04_dongle_pio_zephyr_blink" icon="github" }

@@ -16,4 +16,4 @@ weight: 2
 ![img](/images/esp_jtag_connection.png)
 
 ## Official Guide
-* [Espressif - ESP Prog Guide](https://github.com/espressif/esp-iot-solution/blob/master/documents/evaluation_boards/ESP-Prog_guide_en.md)
+* [Espressif - ESP Prog Guide](https://docs.espressif.com/projects/esp-dev-kits/en/latest/other/esp-prog/user_guide.html)

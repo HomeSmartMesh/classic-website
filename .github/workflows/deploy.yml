@@ -55,6 +55,9 @@ jobs:
       - name: Check plan indexes
         run: npm run check:plans
 
+      - name: Check photo metadata
+        run: npm run check:photos
+
       - name: Install renderer dependencies
         # Keep optional/native dependencies: full collection needs Sharp.
         run: pnpm --dir .tmp/md-render-engine install --frozen-lockfile
@@ -72,6 +75,9 @@ jobs:
 
       - name: Verify responsive image artifact
         run: node scripts/check-image-previews.js dist
+
+      - name: Check internal links
+        run: npm run check:links dist
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

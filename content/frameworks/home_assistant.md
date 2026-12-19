@@ -48,7 +48,7 @@ The gola of this Automation is to adjust the volume of the sonos system with the
 
 * I'm still analyzing the options how CHIP can or will be integrated in Home Assistant
 
-:button[]{link="/frameworks/chip/" label="Project CHIP"}
+:button[]{link="/protocols/matter/" label="Project CHIP"}
 
 ## MQTT-SN over Thread
 * MQTT-SN integration should be trensparent to Home Assistant and treated as any other MQTT connection

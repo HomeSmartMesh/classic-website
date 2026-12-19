@@ -7,7 +7,7 @@ image: /images/uwb/dwm3001-cdk.webp
 order: 2
 ---
 
-:button[]{link="/networks/ultrawideband/" label="Networks / Ultra Wide Band RTLS"}
+:button[]{link="/protocols/ultrawideband/" label="Networks / Ultra Wide Band RTLS"}
 
 # Development Board
 :button[]{link="https://www.qorvo.com/products/p/DWM3001CDK" icon="new" label="product page"}
@@ -54,7 +54,7 @@ order: 2
 
 # FAQ - Discussion
 * Support is available on the [official forum](https://decaforum.decawave.com/). Reviews, experience exchange and ideas related to this page content can be discussed in the forum category
-:button[]{link="https://github.com/HomeSmartMesh/website/discussions" icon="github" label="Home Smart Mesh - UWB General"}
+:button[]{link="https://github.com/HomeSmartMesh/home-automation/discussions" icon="github" label="Home Smart Mesh - UWB General"}
 :button[]{link="https://github.com/nRFMesh/sdk-uwb-zephyr/discussions" icon="github" label="Home Smart Mesh - UWB nRF52 Zephyr"}
 
 :::details{summary="Is the DWM3001 compatible with the previous generation DWM1001 ?"}

@@ -363,14 +363,14 @@ MQTT Explorer showing both topics received from the gateway:
 
 # FAQ - Discussion
 If you need support, want to ask a question or suggest an idea, you can join the discussion on the forum
-:button[]{link="https://github.com/HomeSmartMesh/website/discussions" icon="github" label="Home Smart Mesh - Discussions"}
+:button[]{link="https://github.com/HomeSmartMesh/home-automation/discussions" icon="github" label="Home Smart Mesh - Discussions"}
 
 :::details[]{summary="Can I ran an ESP-Now wifi gateway ?"}
 No, because relaying messages through wifi drops reception success from almost 100% to 25%. It is possible to remediate to this through retries but this will harm the power consumption of end devices which might be the first motivation to use ESP-Now. Therefore, it is recommended that the Gateway forwards messages to another device through a serial uart to maximize ESP-Now listening time.
 :::
 
 :::details{summary="Is it possible for a device to identify its ESP-Now peers ?"}
-* No, given the ESP-Now [API Reference](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/network/esp_now.html#api-reference), it looks like that it is a low level point to point messaging including broadcast, but not more. Therefore it's only based on mac addresses and does not have a higher level management. If it's needed to discover devices without entering their mac manually as a peer list, then it's probably better to look for [ESP-Mesh](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/mesh.html) which is intended to manage a fleet of devices. This [ESP-Mesh-Wrapper](/microcontrollers/esp32/esp-mesh/) is a wrapper for Arduino framework to make usage ESP-Mesh easier.
+* No, given the ESP-Now [API Reference](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/network/esp_now.html#api-reference), it looks like that it is a low level point to point messaging including broadcast, but not more. Therefore it's only based on mac addresses and does not have a higher level management. If it's needed to discover devices without entering their mac manually as a peer list, then it's probably better to look for [ESP-Mesh](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/esp-wifi-mesh.html) which is intended to manage a fleet of devices. This [ESP-Mesh-Wrapper](/microcontrollers/esp32/esp-mesh/) is a wrapper for Arduino framework to make usage ESP-Mesh easier.
 * but I'm not really much satisfied with the custom protocols ideas, the ESP is at its best with wifi, when it comes to 2.4 GHz mesh solutions, why use a custom one while Standards exist like zigbee and Thread.
 :::
 

@@ -50,10 +50,6 @@ Support, reviews, experience exchange and ideas related to this page content can
 2. install a mosquitto version with websocket support
 3. Click on the 3d model of the mosquitto gateway
 
-### Live demo
-
-[demo](https://homesmartmesh.github.io/smart_home_3d_webapp/)
-
 ### Demo light control with power log
 
 :image[]{src="/images/demo1.gif" width=600 }
@@ -267,7 +263,6 @@ The [web_three_interface](https://github.com/HomeSmartMesh/web_three_interface) 
 ### Local host vs remote host
 * preffered and recommended way : host this repo on your own local rapsberry pi webserver. A vpn is recommended as a solution to remotely get into your local netwrok. Any sort of port exposing and https secure hosting will require a complete security check and would be run with an unknown risk.
 
-* non preferred way : but can be used for test and demonstration purpose, directly from github.io : https://homesmartmesh.github.io/smart_home_3d_webapp/
 
 Limitation when using from github .io :
  - Github .io are the exact deployment of this same repo, the master branch is deployed so is not stable and might not run as it did the last time you used it.

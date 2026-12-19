@@ -93,7 +93,7 @@ This section includes instructions how to create an openthread dongle called `Ra
 ## Raspberry Pi Setup
 This section includes steps to install all needed services to run the SensorTag udp-v6 broadcast to mqtt, influxdb and grafana this also inlcudes the boarder router setup as intermediate step.
  
-:button[]{ link="/frameworks/raspi-iot#raspberry-pi-setup" label="raspberry pi setup"}
+:button[]{ link="/frameworks/raspi/#raspberry-pi-setup" label="raspberry pi setup"}
 
 ## Zephyr Tag Firmware
 :button[]{ link="https://github.com/HomeSmartMesh/sdk-hsm-sensortag" label="Zephyr nRF-Connect SensorTag repo" icon="github" }
@@ -118,7 +118,7 @@ west update
 The first presented SDK sample is the overall application that broadcasts all sensors measures, followed by a list of basic applications with minimal code for each driver and sensor separately
 
 ### tag_sensors_broadcast
-:button[]{ link="https://github.com/HomeSmartMesh/sdk-hsm-sensortag/tree/main/samples/openthread_tag_sensors" label="tag sensors broadcast" icon="github" }
+:button[]{ link="https://github.com/HomeSmartMesh/sdk-hsm-sensortag/tree/main/samples/22_openthread_tag_sensors" label="tag sensors broadcast" icon="github" }
 
 ![tag sensor broadcast](/images/thread_sensortag/application.png)
 
@@ -352,7 +352,7 @@ west build -b nrf52840_sensortag -- -DCONF_FILE=prj-shell.conf
 west build -b nrf52840_sensortag -- -DCONF_FILE=prj-log.conf
 west flash
 ```
-:button[]{ link="https://github.com/HomeSmartMesh/sdk-hsm-sensortag/tree/main/samples/tag_sensor_veml6030" label="tag sensor veml6030" icon="github" }
+:button[]{ link="https://github.com/HomeSmartMesh/sdk-hsm-sensortag/tree/main/samples/13_tag_sensor_veml6030" label="tag sensor veml6030" icon="github" }
 
 
 :::details{summary="default config"}
@@ -495,7 +495,7 @@ west build -b nrf52840_sensortag -t guiconfig
 west build -b nrf52840_sensortag -- -DCONF_FILE=prj.conf
 west flash
 ```
-:button[]{ link="https://github.com/HomeSmartMesh/sdk-hsm-sensortag/tree/main/samples/tag_sensor_ms8607" label="tag sensor ms8607" icon="github" }
+:button[]{ link="https://github.com/HomeSmartMesh/sdk-hsm-sensortag/tree/main/samples/12_tag_sensor_ms8607" label="tag sensor ms8607" icon="github" }
 
 
 :::details{summary="default config"}
@@ -563,7 +563,7 @@ west build -b nrf52840_sensortag -t guiconfig
 west build -b nrf52840_sensortag -- -DCONF_FILE=prj.conf
 west flash
 ```
-:button[]{ link="https://github.com/HomeSmartMesh/sdk-hsm-sensortag/tree/main/samples/tag_battery" label="tag battery" icon="github" }
+:button[]{ link="https://github.com/HomeSmartMesh/sdk-hsm-sensortag/tree/main/samples/11_tag_battery" label="tag battery" icon="github" }
 
 
 :::details{summary="default config"}

@@ -81,7 +81,7 @@ protocol:
 Zephyr Board documentation
 
 * https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/zephyr/boards/arm/thingy53_nrf5340/doc/index.html#
-* https://docs.zephyrproject.org/latest/boards/arm/thingy53_nrf5340/doc/index.html
+* https://docs.zephyrproject.org/latest/boards/nordic/thingy53/doc/index.html
 
 # nRF Connect SDK
 ## Working with nRF53 Series

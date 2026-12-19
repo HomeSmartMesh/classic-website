@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="960" height="620" fill="#fbfbf9"/>
+<text x="40" y="44" font-size="20" font-weight="600" fill="#20262d">Menu of the website</text>
+<text x="40" y="78" font-size="14" fill="#5a646e">Today, nine entries</text>
+<text x="540" y="78" font-size="14" fill="#5a646e">New, five entries</text>
+<path d="M340 119.0 C430 119.0 450 119.0 534 119.0" fill="none" stroke="#7b8791" stroke-width="1.5"/><path d="M532 115.0 L540 119.0 L532 123.0 Z" fill="#7b8791"/>
+<path d="M340 175.0 C430 175.0 450 175.0 534 175.0" fill="none" stroke="#7b8791" stroke-width="1.5"/><path d="M532 171.0 L540 175.0 L532 179.0 Z" fill="#7b8791"/>
+<path d="M340 231.0 C430 231.0 450 231.0 534 231.0" fill="none" stroke="#7b8791" stroke-width="1.5"/><path d="M532 227.0 L540 231.0 L532 235.0 Z" fill="#7b8791"/>
+<path d="M340 287.0 C430 287.0 450 287.0 534 287.0" fill="none" stroke="#7b8791" stroke-width="1.5"/><path d="M532 283.0 L540 287.0 L532 291.0 Z" fill="#7b8791"/>
+<path d="M340 343.0 C430 343.0 450 343.0 534 343.0" fill="none" stroke="#7b8791" stroke-width="1.5"/><path d="M532 339.0 L540 343.0 L532 347.0 Z" fill="#7b8791"/>
+<path d="M340 399.0 C430 399.0 450 399.0 534 399.0" fill="none" stroke="#7b8791" stroke-width="1.5"/><path d="M532 395.0 L540 399.0 L532 403.0 Z" fill="#7b8791"/>
+<path d="M340 511.0 C430 511.0 450 511.0 534 511.0" fill="none" stroke="#7b8791" stroke-width="1.5"/><path d="M532 507.0 L540 511.0 L532 515.0 Z" fill="#7b8791"/>
+<path d="M340 567.0 C430 567.0 450 567.0 534 567.0" fill="none" stroke="#7b8791" stroke-width="1.5"/><path d="M532 563.0 L540 567.0 L532 571.0 Z" fill="#7b8791"/>
+<rect x="40" y="96" width="300" height="46" rx="6" fill="#dbe7f5" stroke="#b9c1c8"/><text x="54" y="116" font-size="14" font-weight="600" fill="#20262d">Home</text><text x="54" y="133" font-size="12" fill="#48525b">13 cards and an essay</text>
+<rect x="40" y="152" width="300" height="46" rx="6" fill="#dbe7f5" stroke="#b9c1c8"/><text x="54" y="172" font-size="14" font-weight="600" fill="#20262d">Projects</text><text x="54" y="189" font-size="12" fill="#48525b">4 cards</text>
+<rect x="40" y="208" width="300" height="46" rx="6" fill="#dbe7f5" stroke="#b9c1c8"/><text x="54" y="228" font-size="14" font-weight="600" fill="#20262d">Robotics</text><text x="54" y="245" font-size="12" fill="#48525b">Rovi, Rover, Roborock</text>
+<rect x="40" y="264" width="300" height="46" rx="6" fill="#dbe7f5" stroke="#b9c1c8"/><text x="54" y="284" font-size="14" font-weight="600" fill="#20262d">Web</text><text x="54" y="301" font-size="12" fill="#48525b">Home 3D, Voronoi</text>
+<rect x="40" y="320" width="300" height="46" rx="6" fill="#f1dcda" stroke="#b9c1c8"/><text x="54" y="340" font-size="14" font-weight="600" fill="#20262d">Frameworks</text><text x="54" y="357" font-size="12" fill="#48525b">Raspi, Home Assistant, Zephyr</text>
+<rect x="40" y="376" width="300" height="46" rx="6" fill="#f1dcda" stroke="#b9c1c8"/><text x="54" y="396" font-size="14" font-weight="600" fill="#20262d">Protocols</text><text x="54" y="413" font-size="12" fill="#48525b">Zigbee, Thread, Matter, UWB</text>
+<rect x="40" y="432" width="300" height="46" rx="6" fill="#f1dcda" stroke="#b9c1c8"/><text x="54" y="452" font-size="14" font-weight="600" fill="#20262d">Other</text><text x="54" y="469" font-size="12" fill="#48525b">Sound</text>
+<rect x="40" y="488" width="300" height="46" rx="6" fill="#f6e9cf" stroke="#b9c1c8"/><text x="54" y="508" font-size="14" font-weight="600" fill="#20262d">Microcontrollers</text><text x="54" y="525" font-size="12" fill="#48525b">32 pages</text>
+<rect x="40" y="544" width="300" height="46" rx="6" fill="#e6efe0" stroke="#b9c1c8"/><text x="54" y="564" font-size="14" font-weight="600" fill="#20262d">3D Printing</text><text x="54" y="581" font-size="12" fill="#48525b">9 models</text>
+<text x="352" y="460.0" font-size="12" fill="#8a3a34">removed</text>
+<rect x="540" y="96" width="380" height="46" rx="6" fill="#dbe7f5" stroke="#b9c1c8"/>
+<text x="556" y="116.0" font-size="14" font-weight="600" fill="#20262d">Home</text>
+<text x="556" y="133.0" font-size="12" fill="#48525b">Two sentences, six projects</text>
+<rect x="540" y="152" width="380" height="214" rx="6" fill="#dbe7f5" stroke="#b9c1c8"/>
+<text x="556" y="247.5" font-size="14" font-weight="600" fill="#20262d">Projects</text>
+<text x="556" y="264.5" font-size="12" fill="#48525b">Home automation · Rovi · NFC Whale · Home 3D</text>
+<text x="556" y="281.5" font-size="12" fill="#48525b">Voronoi editor · Sensor tags · UWB positioning</text>
+<rect x="540" y="376" width="380" height="102" rx="6" fill="#f1dcda" stroke="#b9c1c8"/>
+<text x="556" y="415.5" font-size="14" font-weight="600" fill="#20262d">Notes</text>
+<text x="556" y="432.5" font-size="12" fill="#48525b">Zigbee field notes first, then</text>
+<text x="556" y="449.5" font-size="12" fill="#48525b">Thread, Zephyr tracing, ESP-NOW</text>
+<rect x="540" y="488" width="380" height="46" rx="6" fill="#f6e9cf" stroke="#b9c1c8"/>
+<text x="556" y="508.0" font-size="14" font-weight="600" fill="#20262d">Boards</text>
+<text x="556" y="525.0" font-size="12" fill="#48525b">One table, pages only with own results</text>
+<rect x="540" y="544" width="380" height="46" rx="6" fill="#e6efe0" stroke="#b9c1c8"/>
+<text x="556" y="564.0" font-size="14" font-weight="600" fill="#20262d">3D Printing</text>
+<text x="556" y="581.0" font-size="12" fill="#48525b">Unchanged, smaller pictures</text>
+<text x="40" y="608" font-size="12" fill="#5a646e">UWB goes from Protocols to Projects, sensor tags from Microcontrollers. Zephyr goes to Notes. Removed addresses forward to the page that replaces them.</text></svg>

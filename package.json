@@ -7,9 +7,12 @@
     "dev": "astro dev",
     "start": "astro dev",
     "build": "astro build",
-    "preview": "astro preview",
+    "preview": "node src/site-tools/preview.js",
     "astro": "astro",
-    "check:plans": "node scripts/check-plans.js"
+    "check:plans": "node scripts/check-plans.js",
+    "check:photos": "node src/site-tools/photo-metadata.js",
+    "check:links": "node src/site-tools/check-links.js",
+    "photos:strip": "node src/site-tools/photo-metadata.js --strip"
   },
   "dependencies": {
     "@google/model-viewer": "^3.4.0",

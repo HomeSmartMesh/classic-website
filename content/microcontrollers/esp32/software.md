@@ -7,7 +7,7 @@ date: 2020-12-25T00:00:00+09:00
 
 ## Arduino ESP32
 * [platform package](https://github.com/espressif/arduino-esp32)
-* [as an idf component](https://github.com/espressif/arduino-esp32/blob/master/docs/esp-idf_component.md)
+* [as an idf component](https://docs.espressif.com/projects/arduino-esp32/en/latest/esp-idf_component.html)
 
 ## ESP-IDF
 * [esp-idf](https://github.com/espressif/esp-idf)

@@ -12,7 +12,7 @@ image: ./kayak_trailer/13 shape fit mounted.png
 * can be taken along, fits in the kayak behind the seat
 
 models available for free on demand, feel free to ask on the forum
-:button[]{label="Home Smart Mesh - website" link="https://github.com/HomeSmartMesh/website/discussions" icon="github"}
+:button[]{label="Home Smart Mesh - website" link="https://github.com/HomeSmartMesh/home-automation/discussions" icon="github"}
 
 ```yaml gallery
 dir: ./kayak_trailer

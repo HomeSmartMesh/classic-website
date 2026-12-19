@@ -23,4 +23,4 @@ dir: ./wall switch
 
 ![Aqara hue zigbee](/images/aqara hue zigbee.png)
 
-:button[]{link="/frameworks/raspi-iot#hue-light-control" label="More details on the raspberry pi service"}
+:button[]{link="/frameworks/raspi/#hue-light-control" label="More details on the raspberry pi service"}

@@ -23,8 +23,12 @@ node C:/dev/MicroWebStacks/astro-huge-doc/bin/md-render.js build --workspace . -
 node scripts/check-image-previews.js dist
 ```
 
-For a one-shot local preview, use the same engine's
-`preview . --docs-root content` command. No content fetch is needed.
+`npm run preview` does the same build, serves it on <http://localhost:4330> by the rules of
+GitHub Pages and rebuilds after each change in `content/` or `public/`. It reports broken
+internal links and warns when the engine checkout differs from the deployed commit.
+
+Before adding photos run `npm run photos:strip`. It removes location and camera data without
+changing the picture. The deployment stops when a photo still has such data.
 
 See [WORKFLOW.md](WORKFLOW.md) and [plans](plans/README.md) for planning conventions.
 Run `npm run check:plans` to validate the indexes; it needs no dependency install.

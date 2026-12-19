@@ -70,7 +70,7 @@ subscribe to topic
 mosquitto_sub -t 'nrf/#' -v | ts
 ```
 
-start nrf_mesh [py/nrf_mesh](https://github.com/HomeSmartMesh/raspi/tree/master/py/nrf_mesh) from [raspi](https://github.com/HomeSmartMesh/raspi/) Project
+start nrf_mesh [py/nrf_mesh](https://github.com/HomeSmartMesh/home-automation/tree/7f7b002e55121a08b78ccbcd03a103cdd8b3c4c6/py/nrf_mesh) from [raspi](https://github.com/HomeSmartMesh/raspi/) Project
 
 ```shell
 python3 nrf_mesh.py

@@ -6,11 +6,11 @@ order: 21
 image: []
 ---
 # Relates to
-:button[]{link="/microcontrollers/esp32/esp-mesh_wrapper/" label="ESP-Now Wrapper" }
+:button[]{link="/microcontrollers/esp32/esp-now/" label="ESP-Now Wrapper" }
 ## Mesh Alternatives
 :button[]{link="/protocols/thread/" label="Thread"}
 :button[]{link="/protocols/zigbee/" label="Zigbee" }
-:button[]{link="/networks/nrf/" label="Simple Mesh" }
+:button[]{link="/protocols/simple_mesh/" label="Simple Mesh" }
 
 # Github repo
 :button[]{link="https://github.com/ESP32Home/ESPMeshWrapper" icon="github" label="Github repo"}
@@ -217,7 +217,7 @@ RX> from(80:7d:3a:d5:2f:cc) => (Hello dowlink neighbors : 32)
 
 # FAQ - Discussion
 If you need support, want to ask a question or suggest an idea, you can join the discussion on the forum
-:button[]{link="https://github.com/HomeSmartMesh/website/discussions" icon="github" label="Home Smart Mesh - Discussions"}
+:button[]{link="https://github.com/HomeSmartMesh/home-automation/discussions" icon="github" label="Home Smart Mesh - Discussions"}
 
 :::details{summary="What are the alternatives to ESP-Mesh ?"}
 The ESP devices do implement wifi and Bluetooth standards, when it comes to the ESP-Mesh, it is a custom protocol and not used beyond Espressif devices, therefore when it comes to 2.4 GHz mesh solutions, Standards exist and are in quick expansion such as [Zigbee](/protocols/zigbee/) and [Thread](/protocols/thread/).

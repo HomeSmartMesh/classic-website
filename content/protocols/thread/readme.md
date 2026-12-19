@@ -327,8 +327,8 @@ When Forming a network, some Pakets can be sniffed including advertisment
 
 * Example firmware `mqttsn_sleepy_publisher` and `mqttsn_client_publisher` are a port of the nRFSDK example from PCA10056 which was the only supported board to the PCA10059, the nRF52840 USB dongle, therefore the search gateway, connect, publish sequence have been merged in on button and run cyclically on each new press.
 
-:button[]{link="https://github.com/HomeSmartMesh/nrf52_thread_sensortag/tree/main/firmware/mqttsn_sleepy_publisher" icon="github" label="mqttsn_sleepy_publisher"}
-:button[]{link="https://github.com/HomeSmartMesh/nrf52_thread_sensortag/tree/main/firmware/mqttsn_client_publisher" icon="github" label="mqttsn_client_publisher"}
+:button[]{link="https://github.com/HomeSmartMesh/nrf52_thread_sensortag/tree/main/firmware/02_dongle_nrfsdk_mqttsn_sleepy" icon="github" label="mqttsn_sleepy_publisher"}
+:button[]{link="https://github.com/HomeSmartMesh/nrf52_thread_sensortag/tree/main/firmware/01_dongle_nrfsdk_mqttsn_client" icon="github" label="mqttsn_client_publisher"}
 :button[]{link="https://www.oasis-open.org/committees/download.php/66091/MQTT-SN_spec_v1.2.pdf" icon="new" label="MQTT-SN_spec_v1.2.pdf"}
 
 

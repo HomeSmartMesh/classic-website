@@ -10,6 +10,6 @@ features:
 link: https://m5stack.com/collections/m5-core/products/stickv
 ---
 
-[Kendryte K210](https://canaan.io/product/kendryteai)
+[Kendryte K210](https://www.canaan.io)
 
 [Product page](https://m5stack.com/collections/m5-core/products/stickv)
