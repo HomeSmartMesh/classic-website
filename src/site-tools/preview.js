@@ -10,6 +10,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {brokenLinks} from './check-links.js';
 import {writeForwards} from './forwards.js';
+import {addBanner} from './new-site-banner.js';
 import {pagesResolver} from './pages-path.js';
 
 const ROOT = fileURLToPath(new URL('../../', import.meta.url));
@@ -46,7 +47,7 @@ function build() {
                 console.error(`${log.slice(-3000)}\nBuild failed. The last good version stays online.`);
                 return done(false);
             }
-            try { writeForwards(next); } catch (error) { console.error(`${error.message} The last good version stays online.`); return done(false); }
+            try { addBanner(next); writeForwards(next); } catch (error) { console.error(`${error.message} The last good version stays online.`); return done(false); }
             const site = path.join(OUT, 'site');
             rmSync(site, {recursive: true, force: true, maxRetries: 10, retryDelay: 200});
             renameSync(next, site);

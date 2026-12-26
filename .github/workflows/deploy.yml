@@ -76,6 +76,9 @@ jobs:
       - name: Verify responsive image artifact
         run: node scripts/check-image-previews.js dist
 
+      - name: Add banner to the new website
+        run: npm run banner dist
+
       - name: Write forwarding pages
         run: npm run forwards dist
 

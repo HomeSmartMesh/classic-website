@@ -27,6 +27,12 @@ node scripts/check-image-previews.js dist
 GitHub Pages and rebuilds after each change in `content/` or `public/`. It reports broken
 internal links and warns when the engine checkout differs from the deployed commit.
 
+## Banner to the new website
+
+Every page has a banner that links to <https://homesmartmesh.github.io/smart-home-projects/>.
+The preview and the deployment add it to the finished build with `src/site-tools/new-site-banner.js`.
+The text and the look are in that file.
+
 ## Archive and moved pages
 
 - `content/archive/` is on the website. It holds retired work that is worth showing, and each page starts with a notice.

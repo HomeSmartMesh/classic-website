@@ -7,7 +7,7 @@ import {pagesResolver} from './pages-path.js';
 
 const SITE = 'https://homesmartmesh.github.io';
 // Other repositories that publish below the same address.
-const SIBLINGS = ['/web_three_interface/'];
+const SIBLINGS = ['/web_three_interface/', '/smart-home-projects/'];
 const unescape = (s) => s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
     .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
     .replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
