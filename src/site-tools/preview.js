@@ -1,5 +1,5 @@
 // Builds the site with the engine of the deployment and serves it like GitHub Pages.
-//   npm run preview                build, serve on http://localhost:4330/classic/, rebuild on changes
+//   npm run preview                build, serve on http://localhost:4330/classic-website/, rebuild on changes
 //   npm run preview -- --port 80   another port
 //   npm run preview -- --once      no rebuilds
 // The engine checkout is ../../MicroWebStacks/astro-huge-doc or the variable MD_RENDER_ENGINE.

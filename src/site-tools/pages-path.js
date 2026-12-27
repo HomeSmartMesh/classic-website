@@ -5,7 +5,7 @@ import path from 'node:path';
 
 export const SITE = 'https://homesmartmesh.github.io';
 // The site is published below this path, because the new website has the root of the domain.
-export const BASE = '/classic/';
+export const BASE = '/classic-website/';
 
 export function pagesResolver(root) {
     const listings = new Map();

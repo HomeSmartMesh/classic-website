@@ -70,7 +70,7 @@ jobs:
           set -euo pipefail
           echo "Renderer $(git -C .tmp/md-render-engine rev-parse HEAD), Node $(node --version)"
           node .tmp/md-render-engine/bin/md-render.js build \
-            --workspace . --out-dir dist --site 'https://homesmartmesh.github.io/' --base /classic/
+            --workspace . --out-dir dist --site 'https://homesmartmesh.github.io/' --base /classic-website/
           echo "artifact-path=${GITHUB_WORKSPACE}/dist" >> "$GITHUB_OUTPUT"
 
       - name: Verify responsive image artifact

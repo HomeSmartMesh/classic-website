@@ -1,4 +1,4 @@
-// Writes a small forwarding page for every address in forwards.json, written there without /classic, because GitHub Pages
+// Writes a small forwarding page for every address in forwards.json, written there without /classic-website, because GitHub Pages
 // has no redirects. Run it on a finished build:
 //   node src/site-tools/forwards.js dist
 import {existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';

@@ -1,12 +1,12 @@
 # Home Smart Mesh, classic website
 
-Documentation and blog content for <https://homesmartmesh.github.io/classic/>. The
+Documentation and blog content for <https://homesmartmesh.github.io/classic-website/>. The
 [new website](https://homesmartmesh.github.io/) has the main address since 2026-12-27.
 
-Repository names decide the addresses on GitHub Pages: this repository is `classic`, and the new website took over the name
+Repository names decide the addresses on GitHub Pages: this repository is `classic-website`, and the new website took over the name
 `homesmartmesh.github.io`. A clone made before that needs
-`git remote set-url origin https://github.com/HomeSmartMesh/classic.git`. The new website forwards the old addresses
-of these pages to `/classic/`.
+`git remote set-url origin https://github.com/HomeSmartMesh/classic-website.git`. The new website forwards the old addresses
+of these pages to `/classic-website/`.
 
 The site is rendered by [astro-huge-doc](https://github.com/MicroWebStacks/astro-huge-doc).
 The exact source revision and dependency installation are in
@@ -25,11 +25,11 @@ installed via `pnpm install --frozen-lockfile`, including optional dependencies.
 From this workspace in PowerShell:
 
 ```powershell
-node C:/dev/MicroWebStacks/astro-huge-doc/bin/md-render.js build --workspace . --out-dir dist --site https://homesmartmesh.github.io/ --base /classic/
+node C:/dev/MicroWebStacks/astro-huge-doc/bin/md-render.js build --workspace . --out-dir dist --site https://homesmartmesh.github.io/ --base /classic-website/
 node scripts/check-image-previews.js dist
 ```
 
-`npm run preview` does the same build, serves it on <http://localhost:4330/classic/> by the rules of
+`npm run preview` does the same build, serves it on <http://localhost:4330/classic-website/> by the rules of
 GitHub Pages and rebuilds after each change in `content/` or `public/`. It reports broken
 internal links and warns when the engine checkout differs from the deployed commit.
 

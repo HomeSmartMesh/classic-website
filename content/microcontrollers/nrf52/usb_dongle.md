@@ -56,7 +56,7 @@ features:
 :button[]{label="STL models zip" link="https://raw.githubusercontent.com/HomeSmartMesh/models/main/nrf/nRF52840_usb_pogo_top.zip" icon="download"}
 
 ## micro python
-:button[]{label="build micro python" link="https://github.com/HomeSmartMesh/classic/blob/main/archive/upython.md" }
+:button[]{label="build micro python" link="https://github.com/HomeSmartMesh/classic-website/blob/main/archive/upython.md" }
 
 ## gallery
 ```yaml gallery
