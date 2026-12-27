@@ -1,5 +1,5 @@
 // Builds the site with the engine of the deployment and serves it like GitHub Pages.
-//   npm run preview                build, serve on http://localhost:4330, rebuild on changes
+//   npm run preview                build, serve on http://localhost:4330/classic/, rebuild on changes
 //   npm run preview -- --port 80   another port
 //   npm run preview -- --once      no rebuilds
 // The engine checkout is ../../MicroWebStacks/astro-huge-doc or the variable MD_RENDER_ENGINE.
@@ -11,7 +11,7 @@ import {fileURLToPath} from 'node:url';
 import {brokenLinks} from './check-links.js';
 import {writeForwards} from './forwards.js';
 import {addBanner} from './new-site-banner.js';
-import {pagesResolver} from './pages-path.js';
+import {BASE, SITE, pagesResolver} from './pages-path.js';
 
 const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 const OUT = path.join(ROOT, '.tmp/preview');
@@ -39,7 +39,7 @@ function build() {
     return new Promise((done) => {
         let log = '';
         const child = spawn(process.execPath, [path.join(ENGINE, 'bin/md-render.js'), 'build', '--workspace', ROOT, '--out-dir', next,
-            '--site', 'https://homesmartmesh.github.io/'], {cwd: ROOT, env: {...process.env, ASTRO_TELEMETRY_DISABLED: '1'}});
+            '--site', `${SITE}/`, '--base', BASE], {cwd: ROOT, env: {...process.env, ASTRO_TELEMETRY_DISABLED: '1'}});
         child.stdout.on('data', (d) => { log += d; });
         child.stderr.on('data', (d) => { log += d; });
         child.on('close', (code) => {
@@ -54,7 +54,7 @@ function build() {
             resolve = pagesResolver(site);
             const {pages, broken} = brokenLinks(site);
             for (const {page, address} of broken) console.warn(`broken: ${page} -> ${address}`);
-            console.log(`Ready after ${Math.round((Date.now() - started) / 1000)} s: ${pages} pages, ${broken.length} broken links. http://localhost:${port}/`);
+            console.log(`Ready after ${Math.round((Date.now() - started) / 1000)} s: ${pages} pages, ${broken.length} broken links. http://localhost:${port}${BASE}`);
             done(true);
         });
     });
@@ -63,6 +63,7 @@ function build() {
 let resolve = () => null;
 const server = http.createServer((request, response) => {
     const {pathname, search} = new URL(request.url, 'http://localhost');
+    if (pathname === '/') return response.writeHead(302, {Location: BASE}).end();
     const hit = resolve(pathname);
     if (hit?.redirect) return response.writeHead(301, {Location: hit.redirect + search}).end();
     const file = hit?.file ?? path.join(OUT, 'site/404.html');

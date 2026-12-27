@@ -3,6 +3,10 @@
 import {readdirSync, statSync} from 'node:fs';
 import path from 'node:path';
 
+export const SITE = 'https://homesmartmesh.github.io';
+// The site is published below this path, because the new website has the root of the domain.
+export const BASE = '/classic/';
+
 export function pagesResolver(root) {
     const listings = new Map();
     const has = (dir, name) => {
@@ -16,7 +20,8 @@ export function pagesResolver(root) {
     /** Returns {file}, {redirect} or null for a 404. */
     return (pathname) => {
         let parts;
-        try { parts = decodeURIComponent(pathname).split('/').filter(Boolean); } catch { return null; }
+        if (!pathname.startsWith(BASE)) return null;
+        try { parts = decodeURIComponent(pathname.slice(BASE.length)).split('/').filter(Boolean); } catch { return null; }
         if (parts.some((p) => p === '..' || p === '.' || p.includes('\\'))) return null;
         let at = root;
         for (const [i, part] of parts.entries()) {

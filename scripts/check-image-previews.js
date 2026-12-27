@@ -10,10 +10,12 @@ const attrs = (tag) => Object.fromEntries(
     [...tag.matchAll(/\s([\w:-]+)="([^"]*)"/g)].map((match) => [match[1], match[2]])
 );
 const files = new Map();
+// The artifact is published below this path.
+const BASE = '/classic';
 
 async function localFile(url) {
-    assert.match(url, /^\/(?:image-previews|blobs)\/[^?#]+$/, `Unexpected asset URL: ${url}`);
-    const file = path.resolve(artifact, `.${decodeURIComponent(url)}`);
+    assert.match(url, /^\/classic\/(?:image-previews|blobs)\/[^?#]+$/, `Unexpected asset URL: ${url}`);
+    const file = path.resolve(artifact, `.${decodeURIComponent(url.slice(BASE.length))}`);
     const rel = path.relative(artifact, file);
     assert(rel && !rel.startsWith('..') && !path.isAbsolute(rel), `Asset escapes artifact: ${url}`);
     if (!files.has(file)) {
@@ -27,7 +29,7 @@ async function localFile(url) {
 function candidates(image) {
     assert(image.srcset, `Missing responsive candidates: ${image.alt ?? image.src}`);
     return image.srcset.split(',').map((candidate) => {
-        const match = candidate.trim().match(/^(\/image-previews\/[^\s]+\.webp) (\d+)w$/);
+        const match = candidate.trim().match(/^(\/classic\/image-previews\/[^\s]+\.webp) (\d+)w$/);
         assert(match, `Invalid preview candidate: ${candidate}`);
         return {url: match[1], width: Number(match[2])};
     });
@@ -40,7 +42,7 @@ async function main() {
     let eager = 0;
     const verified = new Set();
     for (const image of images) {
-        assert.match(image.src ?? '', /^\/image-previews\//,
+        assert.match(image.src ?? '', /^\/classic\/image-previews\//,
             `3D Printing preview fell back to an original: ${image.src}`);
         assert(Number(image.width) > 0 && Number(image.height) > 0, 'Missing image dimensions');
         assert(image.sizes && image.alt, 'Missing responsive sizes or image description');
@@ -68,7 +70,7 @@ async function main() {
     const previews = new Map();
     for (const [anchor] of gallery) {
         const link = attrs(anchor.slice(0, anchor.indexOf('>') + 1));
-        assert.match(link.href ?? '', /^\/blobs\//, 'Gallery lightbox must retain original');
+        assert.match(link.href ?? '', /^\/classic\/blobs\//, 'Gallery lightbox must retain original');
         assert(Number(link['data-pswp-width']) > 0 && Number(link['data-pswp-height']) > 0,
             'Missing lightbox dimensions');
         const original = await localFile(link.href);

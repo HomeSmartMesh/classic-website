@@ -5,7 +5,7 @@ import {readFileSync, readdirSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
 
-export const NEW_SITE = 'https://homesmartmesh.github.io/smart-home-projects/';
+export const NEW_SITE = 'https://homesmartmesh.github.io/';
 
 // The page layout of the engine. A page without it is a standalone file, such as a demo.
 const LAYOUT = /<div class="appbar-nav_content-footer"[^>]*>/;

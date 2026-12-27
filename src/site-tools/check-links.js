@@ -3,11 +3,10 @@
 import {readFileSync, readdirSync} from 'node:fs';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
-import {pagesResolver} from './pages-path.js';
+import {BASE, SITE, pagesResolver} from './pages-path.js';
 
-const SITE = 'https://homesmartmesh.github.io';
-// Other repositories that publish below the same address.
-const SIBLINGS = ['/web_three_interface/', '/smart-home-projects/'];
+// The new website, and other repositories that publish below the same address.
+const elsewhere = (pathname) => pathname === '/' || pathname.startsWith('/web_three_interface/');
 const unescape = (s) => s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
     .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
     .replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
@@ -27,11 +26,11 @@ export function brokenLinks(root) {
     const broken = [];
     const files = readdirSync(root, {recursive: true}).filter((f) => f.endsWith('.html'));
     for (const file of files) {
-        const page = `/${file.split(path.sep).join('/').replace(/index\.html$/, '')}`;
+        const page = `${BASE}${file.split(path.sep).join('/').replace(/index\.html$/, '')}`;
         for (const address of addresses(readFileSync(path.join(root, file), 'utf8'))) {
             let url;
             try { url = new URL(address, SITE + page); } catch { broken.push({page, address}); continue; }
-            if (url.origin === SITE && !SIBLINGS.some((s) => url.pathname.startsWith(s)) && !resolve(url.pathname)) broken.push({page, address});
+            if (url.origin === SITE && !elsewhere(url.pathname) && !resolve(url.pathname)) broken.push({page, address});
         }
     }
     return {pages: files.length, broken};
