@@ -39,3 +39,7 @@ Read [WORKFLOW.md](WORKFLOW.md) for the repository workflow contract.
   verify the static artifact when changing the publishing pipeline.
 - Leave commits, pushes and deployment to the maintainer unless explicitly
   requested. Do not modify the framework checkout as part of consumer changes.
+
+## Knowledge stays in the repository
+
+Merge what an agent learns into this repository's own documentation and knowledge, in the same change. Do not keep it in separate memory files of an agent. They are hard to maintain, and other computers and agents do not see them.
