@@ -43,7 +43,7 @@ No longer in use. The robot ran with [Valetudo](https://valetudo.cloud/) instead
 
 * the node.js app in the `raspi` repository
 
-:button[]{label="hover_poll.js" link="https://github.com/HomeSmartMesh/raspi/blob/master/js/telegraf/hover_poll.js" icon="github" }
+:button[]{label="hover_poll.js" link="https://github.com/HomeSmartMesh/home-automation/blob/e276979/js/telegraf/hover_poll.js" icon="github" }
 
 * The complete node.js service main file
 

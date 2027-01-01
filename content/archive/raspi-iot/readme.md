@@ -63,7 +63,7 @@ This `mobile first` webapp from the [web/home-next](https://github.com/HomeSmart
   * Zigbee2mqtt : https://www.zigbee2mqtt.io/
   * nrf2mqtt : [github nRF52_Mesh nrf_mesh](https://github.com/HomeSmartMesh/home-automation/tree/7f7b002e55121a08b78ccbcd03a103cdd8b3c4c6/py/nrf_mesh)
   * miflora2mqtt
-  * telegram bots2mqtt : [js/telegraf](https://github.com/HomeSmartMesh/raspi/tree/master/js/telegraf) based on https://github.com/telegraf/telegraf
+  * telegram bots2mqtt : [js/telegraf](https://github.com/HomeSmartMesh/home-automation/tree/e276979/js/telegraf) based on https://github.com/telegraf/telegraf
 * automation services
   * Light control : [py/hue](https://github.com/HomeSmartMesh/raspi/tree/master/py/hue)
   * Phantom Load cut : [js/pc_control](https://github.com/HomeSmartMesh/raspi/tree/master/js/pc_control)
@@ -74,7 +74,7 @@ This `mobile first` webapp from the [web/home-next](https://github.com/HomeSmart
   * 3D webapp : https://github.com/HomeSmartMesh/smart_home_3d_webapp
   * Led panel : [js/leds_panel](https://github.com/HomeSmartMesh/home-automation/tree/5dd3307ef7abe113e3a477076f4f64030175c7a2/js/leds_panel)
   * Bed heating : [js/bed_heating](https://github.com/HomeSmartMesh/home-automation/tree/5dd3307ef7abe113e3a477076f4f64030175c7a2/js/bed_heating)
-  * Roborock Chat : [js/telegraf/hover_poll.js](https://github.com/HomeSmartMesh/raspi/blob/master/js/telegraf/hover_poll.js)
+  * Roborock Chat : [js/telegraf/hover_poll.js](https://github.com/HomeSmartMesh/home-automation/blob/e276979/js/telegraf/hover_poll.js)
 * others
   * graphql sensors : experimental service, details in [js/graphql](https://github.com/HomeSmartMesh/home-automation/blob/cc43d1f4ae37d36b5c4967f6281f714be54e7c51/js/graphql/readme.md)
 
@@ -106,7 +106,7 @@ In case the same raspberry pi was already known under a different host, make sur
 
 1. download and run the `get_raspi.sh` with the following commands
     ```shell
-    curl https://raw.githubusercontent.com/HomeSmartMesh/raspi/master/get_raspi.sh -o get_raspi.sh && sudo bash get_raspi.sh
+    curl https://raw.githubusercontent.com/HomeSmartMesh/home-automation/e276979/get_raspi.sh -o get_raspi.sh && sudo bash get_raspi.sh
     ```
 :::details{summary="Script Details"}
 The `get_raspi.sh` script will run the following
@@ -213,8 +213,8 @@ usage with a thread sensor gag
 * repo directory : https://github.com/HomeSmartMesh/raspi/tree/master/py/influx
 
 Features :
-* easily deploy as a Linux service : https://github.com/HomeSmartMesh/raspi/blob/master/py/influx/influx_mqtt.service
-* json config : https://github.com/HomeSmartMesh/raspi/blob/master/py/influx/config.json
+* easily deploy as a Linux service : https://github.com/HomeSmartMesh/home-automation/blob/e276979/py/influx/influx_mqtt.service
+* json config : https://github.com/HomeSmartMesh/home-automation/blob/e276979/py/influx/config.json
 * `subscriptions` : topics suscriptions list
 
 ```json
@@ -318,7 +318,7 @@ zig/living heat {
 :image[]{src="/images/hover_chat.png" width="600" }
 
 * using the amazing node.js telegraf framework : https://github.com/telegraf/telegraf
-* Roborock Chat : [js/telegraf/hover_poll.js](https://github.com/HomeSmartMesh/raspi/blob/master/js/telegraf/hover_poll.js)
+* Roborock Chat : [js/telegraf/hover_poll.js](https://github.com/HomeSmartMesh/home-automation/blob/e276979/js/telegraf/hover_poll.js)
 
 ## Hue Light control
 
