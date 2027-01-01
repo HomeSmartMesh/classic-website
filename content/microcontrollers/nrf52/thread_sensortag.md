@@ -285,7 +285,7 @@ socat UDP6-LISTEN:4242,fork STDOUT
 
 * This python script captures Ipv6 UDP packets and forwards their json payload to a configured MQTT broker
 
-:button[]{ link="https://github.com/HomeSmartMesh/raspi/blob/master/py/thread_tags/thread_tags.py" label="python json string to MQTT" icon="github" }
+:button[]{ link="https://github.com/HomeSmartMesh/home-automation/blob/e276979/py/thread_tags/thread_tags.py" label="python json string to MQTT" icon="github" }
 
 * the config file of the script allows to provide the MQTT broquer and to replace the device id with a friendly name, which is important not to hardcode the id in any source and to avoid firmware updates when moving the sensors from one room to another.
 

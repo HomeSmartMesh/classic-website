@@ -83,7 +83,7 @@ Dependency Graph
 
 :button[]{link="https://github.com/ESP32Home/timercam_mqtt" label="ESP32 Program Github Repo" }
 
-:button[]{link="https://github.com/HomeSmartMesh/raspi/tree/master/js/camera_lapse" label="Node.js record service Github Repo" }
+:button[]{link="https://github.com/HomeSmartMesh/home-automation/tree/e276979/js/camera_lapse" label="Node.js record service Github Repo" }
 
 
 :::details{summary="Json Conf ..."}
